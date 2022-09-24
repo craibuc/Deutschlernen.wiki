@@ -22,4 +22,4 @@
 
 == References
 
-- [German Contractions](https://www.fluentu.com/blog/german/german-contractions/)
+- https://www.fluentu.com/blog/german/german-contractions/[German Contractions]

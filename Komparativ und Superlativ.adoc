@@ -1,0 +1,75 @@
+== Komparativ und Superlativ
+
+Augenblicke p. 147 - 151
+
+belieben - to believe
+
+=== Komparativ
+
+==== X so [adjective] wie Y (X as [adjective] as Y)
+
+- Mein Bruder ist *so* groß *wie* meine Schwester.  _My brother is as tall as my sister._
+- Gymnastik ist *so* populärer *wie* Fitnesstraining.  _Gymnastics is as popular as fitness._
+
+==== X ist [adjective] + -er als Y (X is [adjective]er than Y)
+
+- Mein Bruder ist groß**er** *als* meine Schwester.  _My brother is taller than my sister._
+- Fußball ist populär**er** *als* Handball.  _Soccer is more popular than handball._
+
+=== Superlativ
+
+Most or least.
+
+==== [adjective] + -ste
+
+- Schwimmen ist die populär**ste** Sportart.  _Swimming is the most-popular sport._
+
+NOTE: an e is added when the adjective ens in d, s, sch, t, or z.
+
+==== am [adjective] + -sten
+
+- Schwimmen ist am populär**sten**.  _Swimming is the most-popular._
+
+NOTE: an e is added when the adjective ens in d, s, sch, t, or z.
+
+=== Adjective
+
+### Regelmäßige Komparativ und Superlativformen
+
+|===
+|Positiv|Komparativ|Superlativ
+|effektiv (effective)|effektiver|am effektivsten
+|häufig (frequent)|häufiger|am häufigsten
+|interessant (interesting)|interessanter|am interessantesten
+|leicht (easy)|leichter|am leichtesten
+|schwer (difficult)|schwerer|am schwersten
+|wenig (little)|weniger|am wenigsten
+|===
+
+### Umlaut im Komparativ und Superlativ
+
+|===
+|Positiv|Komparativ|Superlativ
+|---|---|----
+|alt (old)|älter|am ältesten
+|gesund (healthy)|gesünder|am gesündesten
+|groß (tal)|größer|am größten
+|jung (young)|jünger|am jüngsten
+|kalt (cold)|kälter|am kältesten
+|kurz (short)|kürzer|am kürzesten
+|oft (often)|öfter|am öftesten
+|schwach (weak)|schwächer|am schwächsten
+|stark (strong)|stärker|am stärksten
+|warm (warm)|wärmer|am wärmsten
+|===
+
+### Unregelmäßige Formen
+
+|===
+|Positiv|Komparativ|Superlativ
+|gern (gladly)|lieber|am liebsten
+|gut (good)|besser|am besten
+|hoch (high)|höher|am höchsten
+|nah (near)|näher|am nächsten
+|viel (many)|mehr|am meisten
+|===

@@ -1,0 +1,25 @@
+|===
+|words|contraction|meaning|example
+|an + dem|am|on the/at the|Ich bin *am* Rathaus. _I'm at the town hall._
+|an + das|ans|on the/at the|Er ist *ans* Haus gebunden. _He's stuck indoors._
+|auf + das|aufs|on the / at the|Es läuft *aufs* Geld hinaus. _It comes down to the money._
+|bei + dem|beim|at the / in the / with the|- Sie ist *beim* Freund. _She's with the boyfriend._ - *Beim* ersten Mal könnte es schwer werden. _The first time could be difficult._
+|durch + das|durchs| through the|Es gleitet *durchs* Wasser. _It slides through the water._
+|für + das|fürs|for the|Das ist nur *fürs* Auge. _That's only window-dressing._ Literally, “That is only for the eyes.”
+|hinter + dem|hinterm|behind the|Ich stehe *hinterm* Haus. _I'm standing behind the house._
+|in + das|ins|in the / into the / to the|Wir gehen *ins* Kino. _We're going to the cinema._<br>Er ist *ins* Bett gegangen. _He has gone to bed._
+|in + dem|im|at / in the|Er sitzt *im* Restaurant. _He's sitting in the restaurant._ Ich warte geduldig *im* Auto. _I'm waiting patiently in the car._
+|über + das|übers|over the / about the|Ich rede *übers* Buch. _I'm talking about the book._
+|um + das|ums|at the / around|Viele Bäume stehen *ums* Haus. _There are many trees around the house._ <br>Sie ist ums Leben gekommen. _She has passed away._
+|unter + das|unters|under the|Ich lege mich *unters* Messer. _I'm going under the knife._
+|unter + dem|unterm|under the|Ich habe es *unterm* Ladentisch gefunden. _I found it under the counter._
+|von + dem|vom|from the|Es dauert *vom* 1. Januar bis 11. Januar. _It'll take between January 1st and January 11th._<br>Sie schweifen *vom* Thema ab. _They wandered from the subject._
+|vor + das|vors|in front of the|Sie geht *vors* Haus. _She goes in front of the house._
+|vor + dem|vorm|in front of the / from|Er hat mich *vorm* Ertrinken gerettet. _He rescued me from drowning._
+|zu + dem|zum|to the / to|Wie komme ich *zum* Stadtzentrum? _How do I get to the city center?_ <br>Ich hätte gern einen Kaffee *zum* mitnehmen, bitte. _I would like a coffee to go, please._
+|zu + der|zur|to the / to|Die Kinder gehen *zur* Schule. _The kids are going to school._ <br>Wir stehen gerne *zur* Verfügung. _We're pleased to be available._
+|===
+
+== References
+
+- [German Contractions](https://www.fluentu.com/blog/german/german-contractions/)

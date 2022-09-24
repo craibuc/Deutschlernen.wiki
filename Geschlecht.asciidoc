@@ -1,5 +1,58 @@
 == Maskulinum (der)
 
+|===
+|Rule|Examples|Exceptions
+|-ant/-ent|der Student (student)|
+|-er|der Vater (father)|die Butter (butter), das Fenster (window), die Mutter (mother), die Leiter (ladder)
+|-ich|der Teppich (carpet)|
+|-ismus|der Alkoholismus (alcoholism),der Optimismus (optimism)|
+|-ist|der Tourist (tourist)|
+|-ling|der Schmetterling (butterfly), der Liebling (darling)|
+|-or|der Direktor (director)|
+|days of the week|der Montag (Monday)|
+|names of months|der Oktober (October)|
+|seasons|der Frühling (spring)|
+|times of the day|der Morgen (morning)|
+|weather|der Regen (rain), der Schnee (snow), der Wind (wind)|
+|directions|der Süden (south), der Norden (north), Osten (east), Westen (west)|
+|alcohol|der Wein, der Cognac (cognac)|das Bier (beer)
+|car brands|der Audi, der Fiat, der Ford|
+|===
+
 == Femininum (die)
 
+|===
+|Rule|Examples
+|-anz/enz|die Intelligenz (intelligence)
+|-e|die Nase (nose)
+|-ei|die Bäckerei (bakery)
+|-heit|die Freiheit (freedom)
+|-keit|die Freundlichkeit (friendliness)
+|-ie|die Fotografie (photography)
+|-ik|die Statistik (statistics)
+|-ion|die Aktion (action)
+|-ität|die Universität (University)
+|-schaft|die Wissenschaft (science), die Wirtschaft (economy)
+|-ung|die Ahnung (idea), die Wohnung (apartment)
+|-ur|die Natur (nature)
+|trees, fruits, and flowers|die Eiche (oak), die Birne (pear), die Rose (rose), exceptions: der Baum (tree), der Apfel (apple), der Pfirsich (peach)
+|names of ships|die Titanic, die Queen Elizabeth
+|numbers used as nouns|die Zwei, die Hundert, die Million
+|===
+
 == Neutrum (das)
+
+|===
+|Rule|Examples|Exceptions
+|-chen|das Mädchen (girl)|
+|-lein|das Fraulein|
+|-ment|das Dokument (document)|
+|-tum|das Eigentum (property)|der Irrtum (mistake), der Reichtum (wealth)
+|-um|das Datum (date)|
+|colors|das Blau (blue), das Rot (red), das Weiß (white)|
+|nouns that originate from verbs|das Essen (eating), Lernen (learning), Reisen (traveling)|
+|===
+
+== Reference
+
+- https://www.optilingo.com/blog/german/german-articles/[Der, Die, or Das? Master German Articles Easily]

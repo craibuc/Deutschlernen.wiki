@@ -7,17 +7,19 @@
 |Dative|dem / -en|der / -en|dem / -en|den / -en
 |===
 
-=== im Akkusativ
+=== Akkusativpräpositionen / im (in dem) Akkusativ
+
+Augenblicke p. 79
 
 |===
 |Deutsch|English|Augenblicke|Example
 |bis|until, by, to||*bis* nächste Woche, *bis* nächsten Donnerstag
-|durch|through, across|p. 79|*durch* den Tunnel, *durch* die Stadt
+|durch|through, across||*durch* den Tunnel, *durch* die Stadt
 |entlang|along, down||die Straße *entlang*, den Fluss *entlang*
-|für|for|*Für* besser^1^ Noten brauche ich also einen Plan! (p, 79)|*für* meinen Bruder, *für* zwei Stunden
-|gegen|against|Manchmal arbeite ich *gegen* mich^2^ selbst.  (p. 79)|*gegen* die Wand, *gegen* 3 Uhr
-|ohne|without|*Ohne* meinen^3^ Terminkalendar vergesse ich alles.  (p. 79)|*ohne* dich, *ohne* einen Mantel
-|um|around, at|Ich laufe *um* den^4^ Park (m). (p. 79)|*um* den Tisch, *um* 3 Uhr
+|für|for|*Für* besser^1^ Noten brauche ich also einen Plan!|*für* meinen Bruder, *für* zwei Stunden
+|gegen|against|Manchmal arbeite ich *gegen* mich^2^ selbst.|*gegen* die Wand, *gegen* 3 Uhr
+|ohne|without|*Ohne* meinen^3^ Terminkalender vergesse ich alles.|*ohne* dich, *ohne* einen Mantel
+|um|around, at|Ich laufe *um* den^4^ Park (m).|*um* den Tisch, *um* 3 Uhr
 |wider|against, contra||*wider* meine Erwartungen, *wider* die Natur
 |===
 
@@ -26,59 +28,73 @@
 . Possessivpronomen (ein-Wort)
 . Bestimmter Artikel
 
-=== im Dativ
+=== Dativpräpositionen / Artikel im (in dem) Dativ
+
+Augenblicke p. 117
 
 |===
-|Deutsch|English|Augenblicke|Example
-|ab|||✓
-|an||✓|✓|pg. 174
-|auf|to, on|✓|✓|pg. 174
-|aus|from, out of, with||✓|pg. 117
-|außer|except for, besides||✓
-|bei|at, near||✓
-|bis|until, by, to|✓|
-|durch|through, across|✓||pg. 92
-|entlang|along, down|✓|
-|für|for|✓||pg. 92
-|gegen|against|✓||pg. 92
-|hinter||✓|✓|pg. 174
-|in||✓|✓|pg. 174
-|mit|with, by||✓
-|neben|next|✓|✓|pg. 174
-|nach|after, to||✓
-|ohne|without|✓||pg. 92
-|seit|since, for||✓
-|über|over,above|✓|✓|pg. 174
-|um|around, at|✓||pg. 92
-|unter||✓|✓|pg. 174
-|von|from, by||✓
-|vor|in front|✓|✓|pg. 174
-|zu|at, often, to, towards||✓|pg. 117
-|zwischen||✓|✓|pg. 174
+|Deutsch|English|Example
+|aus|from, out of, with|Sie kommt *aus der* Stadt (f).  (She comes from the city.)
+|außer|except for, besides|Alle außer mir gehen *ins (in das)* Konzert (n). (Everyone except for me is going to the concert.)
+|bei|at, near|Ich wohne *bei meiner* Schwester (f). (I live at my sister's.)
+|mit|with, by|Wir nehmen dem Hund (m) mit. (We are taking the dog along.)
+|nach|after, to|*Nach dem* Film (m) gehen wir essen. (After the movie we are going out to eat.)
+|seit|since, for|Sie trink seit drei Jahren nicht. (She hasn't drank for three years.)
+|von|from, by|Das Geschenk ist *von mir*. (The present is from me.)
+|zu|at, often, to, towards|Gehst du *zur (zu der)* Post? (Are you going to the post office?)
 |===
 
-=== Wechselpräpstitionen
+- https://study.com/academy/lesson/german-dative-prepositions.html[German Dative Prepositions]
 
+=== Wechselpräpositionen (alternating prepositions)
+
+Augenblicke p. 171 -176
+
+==== Akkusative
+
+* directionality or motion
+* Wohin? (to where)
+
+.Examples
+* Der Spieler läuft *auf den* Fußballplatz (m).
+* Der Spieler schießt den Ball *ins (in das)* Tor (n).
+* Der Ball fliegt *ins (in das)* Tor (n)!
+
+==== Dative
+
+* no motion or direction
+* Wo? (where)
+
+.Examples
+
+* Der Spieler steht *auf dem* Tor (n).
+* Die Zuschauer sind *im (in dem)* Stadion (n).
+* Der Torwart steht *vor dem* Tor (n).
+* Der Trainer steht *neben dem* Feld (n).
 
 |===
-|deutsch|english|Augenblicke|Akkusativ|Dativ
-|an||174||
-|auf|to, on|174|Legen Sie das Buch *auf* den Tisch. (Put/Lay the book on the table.)|Das Buch liegt *auf* dem Tisch. (The book's lying on the table.)
-|hinter||174||
-|in||174|Wir gehen *ins* (*in* des) Kino. (We're going to the movies.)|Wir sind *im* (*in* dem) Kino. (We're at the movies/cinema.)
-|neben|next|174||
-|über|over,above|174||
-|unter||174||
-|vor|in front|(p. 174)||Der Sspieler steht *vor* dem Tor. 
-|zwischen||174||
+|deutsch|english|Akkusativ|Dativ
+|an|||
+|auf|to, on|Legen Sie das Buch *auf* *den* Tisch. (Put/Lay the book on the table.)|Das Buch liegt *auf* *dem* Tisch. (The book's lying on the table.)
+|hinter|||
+|in||Wir gehen *ins* (*in* *des*) Kino. (We're going to the movies.)|Wir sind *im* (*in* *dem*) Kino. (We're at the movies/cinema.)
+|neben|next||
+|über|over,above||
+|unter|||
+|vor|in front||Der Spieler steht *vor* *dem* Tor. 
+|zwischen|||
 |===
 
+=== Verben
+
 |===
-|Deutsch|English|ich|du|er/sie/es|wir|ihr|sie/Sie
-|||-e|-st|-t|-en|-t|-en
-|legen _v/t_|to lie/place/put|lege|legst|legt|legen|legt|legen
-|liegen _v/i_|to lie/rest|liege|liegst|liegt|liegen|liegt|liegen
-||||||||
-||||||||
-||||||||
+|Deutsch|X|English|ich|du|er/sie/es|wir|ihr|sie/Sie
+||||-e|-st|-t|-en|-t|-en
+|laufen|*v/i v/t*|run/walk||läufst|läuft|||
+|legen|*v/t*|to lie/place/put||||||
+|liegen|*v/i*|to lie/rest||||||
+|schießen|*v/i v/t*|shoot/fire/score||||||
+|stehen|*v/i*|to stand||||||
 |===
+
+NOTE: *v/t* - transitive verb; *v/i* - intransitive verb

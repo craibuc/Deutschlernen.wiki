@@ -1,4 +1,4 @@
-## Verbenpräsens
+## Präsens
 
 Verb|English|Trennbarpräfix|Untrennbarpräfix|Verbformen|1s|2s|3s|1p|2p|3p
 ---|---|---|---|---|---|---|---|---|---|---

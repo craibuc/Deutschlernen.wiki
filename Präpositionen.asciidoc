@@ -1,13 +1,6 @@
 == Präpositionen
 
-|===
-|Case|♂|♀|⚲|∞
-|Nominativ|der / -e|die / -e|das / -e|die / -en
-|Akkusativ|den / -en|die / -e|das / -e|die / -en
-|Dative|dem / -en|der / -en|dem / -en|den / -en
-|===
-
-=== Akkusativpräpositionen / im (in dem) Akkusativ
+=== Akkusativpräpositionen / Artikel im (in dem) Akkusativ
 
 Augenblicke p. 79
 
@@ -27,6 +20,8 @@ Augenblicke p. 79
 . Personalpronomen
 . Possessivpronomen (ein-Wort)
 . Bestimmter Artikel
+
+- https://www.germanwithantrim.com/accusative-prepositions-in-german-meanings-use-examples-practice/[Accusative Prepositions in German: Meanings, Use, Examples & Practice]
 
 === Dativpräpositionen / Artikel im (in dem) Dativ
 
@@ -60,7 +55,7 @@ Augenblicke p. 171 -176
 * Der Spieler schießt den Ball *ins (in das)* Tor (n).
 * Der Ball fliegt *ins (in das)* Tor (n)!
 
-==== Dative
+==== Dativ
 
 * no motion or direction
 * Wo? (where)
@@ -68,33 +63,62 @@ Augenblicke p. 171 -176
 .Examples
 
 * Der Spieler steht *auf dem* Tor (n).
-* Die Zuschauer sind *im (in dem)* Stadion (n).
 * Der Torwart steht *vor dem* Tor (n).
-* Der Trainer steht *neben dem* Feld (n).
 
 |===
 |deutsch|english|Akkusativ|Dativ
-|an|||
-|auf|to, on|Legen Sie das Buch *auf* *den* Tisch. (Put/Lay the book on the table.)|Das Buch liegt *auf* *dem* Tisch. (The book's lying on the table.)
-|hinter|||
-|in||Wir gehen *ins* (*in* *des*) Kino. (We're going to the movies.)|Wir sind *im* (*in* *dem*) Kino. (We're at the movies/cinema.)
-|neben|next||
+|an|on|Ich hänge das Poster *an die* Wand (f).|Das Poster hängt *an der* Wand (f).
+|auf|to, on|Legen Sie das Buch *auf den* Tisch. (Put/Lay the book on the table.)|Das Buch liegt *auf dem* Tisch. (The book's lying on the table.)
+|hinter|behind||
+|in|in/at/within|Wir gehen *ins* (*in des*) Kino. (We're going to the movies.)|Die Zuschauer sind *im (in dem)* Stadion (n).
+|neben|next||Der Trainer steht *neben dem* Feld (n).
 |über|over,above||
-|unter|||
-|vor|in front||Der Spieler steht *vor* *dem* Tor. 
-|zwischen|||
+|unter|below||
+|vor|in front||Der Spieler steht *vor dem* Tor. 
+|zwischen|between||
+|===
+
+=== Bestimmter Artikel
+
+|===
+|Case|♂|♀|⚲|∞
+|Nominativ|der / -e|die / -e|das / -e|die / -en
+|Akkusativ|den / -en|die / -e|das / -e|die / -en
+|Dative|dem / -en|der / -en|dem / -en|den / -en
+|===
+
+=== Nomen
+
+|===
+|Deutsch|English
+|das Feld|field
+|das Fenster|window
+|die Hand/Händen|hand
+|das Haus|house
+|der Pferdewagen|horse-drawn carriage
+|der Schreibtisch|desk
+|der Schulhof|playground
+|der Spieler|
+|das Stadion|stadium
+|der Stuhl|chair
+|der Tisch|table
+|das Tor|gate/door/goal
+|der Torwart|goalkeeper
+|der Zuschauer|spectator
 |===
 
 === Verben
 
 |===
-|Deutsch|X|English|ich|du|er/sie/es|wir|ihr|sie/Sie
-||||-e|-st|-t|-en|-t|-en
-|laufen|*v/i v/t*|run/walk||läufst|läuft|||
-|legen|*v/t*|to lie/place/put||||||
-|liegen|*v/i*|to lie/rest||||||
-|schießen|*v/i v/t*|shoot/fire/score||||||
-|stehen|*v/i*|to stand||||||
+|Deutsch|intrans.|trans.|English|Akkusative|Dativ
+|fliegen|✓|✓|fly|Der Ball fliegt *ins (in das)* Tor (n)!|
+|hängen|✓|✓|hang|*Wohin* hänge ich das Poster?  Ich hänge das Poster an *die* Wand (f).|*Wo* hängt das Poster?  Das Poster hängt an *der* Wand (f).
+|laufen|✓|✓|run/walk||
+|legen||✓|lie/place/put||
+|liegen|✓||lie/rest||
+|schießen|✓|✓|shoot/fire/score||
+|stehen|✓||to stand||Der Spieler steht *auf dem* Tor (n).
+|stellen||✓|provide,make,place||
 |===
 
-NOTE: *v/t* - transitive verb; *v/i* - intransitive verb
+NOTE: legen + stellen folgt Akkusativ; liegen + stehen folgt Dativ

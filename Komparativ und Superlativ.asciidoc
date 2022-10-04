@@ -73,3 +73,7 @@ NOTE: an e is added when the adjective ens in d, s, sch, t, or z.
 |nah (near)|näher|am nächsten
 |viel (many)|mehr|am meisten
 |===
+
+### References
+
+- https://www.optilingo.com/blog/german/german-adjectives/[Your Essential Guide to German Adjectives]

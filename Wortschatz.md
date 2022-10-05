@@ -1,6 +1,6 @@
-# Modul 4 Wortschatz
+## Modul 4
 
-## Nomen
+### Nomen
 
 Deutsch|English
 ---|---
@@ -24,7 +24,7 @@ Die Verbindung, die Verbindungen zu etw (Dat)|the connection, the connections to
 Die Vorbereitung, die Vorbereitungen auf etwas (Akk)|the preparation, the preparations for something (-)
 Der Wettkampf, die Wettkämpfe|the competition/meet, the competitions/meets
 
-## Verben
+### Verben
 
 Deutsch|English
 ---|---
@@ -51,7 +51,7 @@ zeigen, er zeigt, hat gezeigt|to show, he shows, has shown
 Zeit verbringen, sie verbringt Zeit, hat Zeit verbracht|to spend time, she spends time, has spent time
 zunehmen, er nimmt zu, hat zugenommen|to gain weight, he gains weight, has gained weight
 
-## Reflexiva
+### Reflexiva
 
 Deutsch|English
 ---|---
@@ -65,7 +65,7 @@ sich (Dat) etw (Akk) holen, sie holt sich etw, hat sich etw geholt|to get/fetch 
 sich (Akk) schminken, er schminkt sich, hat sich geschminkt|to make oneself (-) up, he makes himself up, has made oneself up [commonly: "to put on make-up"]
 sich (Akk) treffen mit, sie trifft sich mit, hat sich mit jmdm getroffen|to meet [with someone], she meets with someone, has met with someone
 
-## Adjektive
+### Adjektive
 
 Deutsch|English
 ---|---
@@ -79,7 +79,7 @@ gern, lieber, am liebsten|like, prefer (between two options), prefer most (out o
 sportlich, sportlicher, sportlichst-/am sportlichsten|athletic, more athletic, most athletic
 regelmäßig, regelmäßiger, regelmäßigst-/am regelmäßigsten|regular/consistent, more regular/more consistent, most regular/most consistent
 
-## Zusätzliche Wörter
+### Zusätzliche Wörter
 Deutsch|English
 ---|---
 wohin|where to

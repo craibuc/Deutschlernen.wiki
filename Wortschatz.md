@@ -238,7 +238,7 @@ Deutsch|English
 wohin|where to
 wohl|likely
 
-## Modul 5 Wortschatz
+## Modul 5
 
 ### Nomen
 

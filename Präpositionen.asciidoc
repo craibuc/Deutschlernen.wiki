@@ -1,6 +1,4 @@
-== Präpositionen
-
-=== Akkusativpräpositionen / Artikel im (in dem) Akkusativ
+== Akkusativpräpositionen / Artikel im (in dem) Akkusativ
 
 Augenblicke p. 79
 
@@ -41,11 +39,11 @@ Augenblicke p. 117
 
 - https://study.com/academy/lesson/german-dative-prepositions.html[German Dative Prepositions]
 
-=== Wechselpräpositionen (alternating prepositions)
+== Wechselpräpositionen (alternating prepositions)
 
 Augenblicke p. 171 -176
 
-==== Akkusative
+=== Akkusative
 
 * directionality or motion
 * Wohin? (to where)
@@ -55,7 +53,7 @@ Augenblicke p. 171 -176
 * Der Spieler schießt den Ball *ins (in das)* Tor (n).
 * Der Ball fliegt *ins (in das)* Tor (n)!
 
-==== Dativ
+=== Dativ
 
 * no motion or direction
 * Wo? (where)
@@ -78,7 +76,7 @@ Augenblicke p. 171 -176
 |zwischen|between||
 |===
 
-=== Bestimmter Artikel
+== Bestimmter Artikel
 
 |===
 |Case|♂|♀|⚲|∞
@@ -87,7 +85,7 @@ Augenblicke p. 171 -176
 |Dative|dem / -en|der / -en|dem / -en|den / -en
 |===
 
-=== Nomen
+== Nomen
 
 |===
 |Deutsch|English
@@ -107,7 +105,7 @@ Augenblicke p. 171 -176
 |der Zuschauer|spectator
 |===
 
-=== Verben
+== Verben
 
 |===
 |Deutsch|intrans.|trans.|English|Akkusative|Dativ

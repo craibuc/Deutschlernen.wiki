@@ -1,3 +1,156 @@
+## Modul 1
+
+### Nomen
+
+Deutsch|English
+---|---
+das Adjektiv, die Adjektive|the adjective, the adjectives
+das Alter (sg.)|age
+das Buch, die Bücher|the book, the books
+das Ergebnis, die Ergebnisse|the result, the results (e.g., of a survey)
+das Land, die Länder|the country/land, the countries/lands
+das Nomen, die Nomen|the noun, the nouns
+das Rollenspiel, die Rollenspiele|the role play, the role plays
+das Verb, die Verben|the verb, the verbs
+der Aufsatz, die Aufsätze|the essay, the essays
+der Charakter, die Charaktere|the personality/character, the personalities/characters
+der Gegenstand, die Gegenstände|the object, the objects
+der Kommilitone, die Kommilitonen|the (male) classmate, the classmates (mixed genders)
+der Name, die Namen|the name, the names
+der Ort, die Orte|the place, the places
+der Stift, die Stifte|the writing utensil, the writing utensils
+der Text, die Texte|the text, the texts
+der Wohnort, die Wohnorte|the residence, the residences
+die Eigenschaft, die Eigenschaften|the quality/characteristic, the qualities/characteristics
+die Familie, die Familien|family, families
+die Familienstruktur, die Familienstrukturen|family structure/structures
+die Frage, die Fragen|question, questions
+die Herkunft, die Herkünfte|the heritage, the heritages (as in family background)
+die Informationen (meist plural)|information
+die Kommilitonin, die Kommilitoninnen|the (female) classmate, the classmates (only female)
+die Sprache, die Sprachen|the language, the languages
+die Statistik, die Statistiken|the statistic, the statistics
+die Stimmung, die Stimmungen|the mood/disposition, the moods/dispositions
+die Strategie, die Strategien|the strategy, the strategies
+die Umfrage, die Umfragen|the survey, the surveys
+die Veränderung, die Veränderungen|the change, the changes
+die Welt, die Welten|the world, the worlds
+die Zahl, die Zahlen|the digit/number, the digits/numbers
+
+### Family
+
+Deutsch|English
+---|---
+die Familie
+das Kind / die Kinder|child, children
+die Tochter / die Töchter|daughter, daughters
+der Sohn / die Söhne|son, sons
+die Mutter, die Mütter|mother, mothers
+der Vater, die Väter|father, fathers
+die Tante, die Tanten|aunt, aunts
+der Onkel, die Onkel|uncle, uncles
+der Opa, die Opas|grandpa, grandpas
+die Oma, die Omas|grandma, grandmas
+Adoptivtochter|adopted daughter
+die Freundin / die Freundinnen|friend/girlfriend, friends/girlfriends
+der Freund / die Freunde|friend/boyfriend, friends
+die Nichte, die Nichten|niece, nieces
+der Neffe, die Neffen|nephew, nephews
+der Bruder, die Brüder|brother, brothers
+die Schwester, die Schwestern|sister, sisters
+die Geschwister|siblings
+die Eltern|parents
+die Großeltern|grandparents
+
+### Verben
+
+Deutsch|English
+---|---
+buchstabieren, er buchstabiert, hat buchstabiert|to spell, he spells, has spelled
+heißen, er heißt, hat geheißen|to be called, he is called, has been called
+kommen, er kommt, ist gekommen|to come, he comes, has come
+lesen, er liest, hat gelesen|to read, he reads, has read
+machen, sie macht, hat gemacht|to do, she does, has done
+sagen, sie sagt, hat gesagt|to say, she says, has said
+schreiben, sie schreibt, hat geschrieben|to write, she writes, has written
+sein, sie ist, ist gewesen|to be, she is, has been
+spielen, er spielt, hat gespielt|to play, he plays, has played
+sprechen, sie spricht, hat gesprochen|to speak, she speaks, has spoken
+wohnen, sie wohnt, hat gewohnt|to live/reside, she lives/resides, has lived/resided
+
+### Adjektiven
+
+Deutsch|English
+---|---
+alleinerziehend|single parent
+gleichgeschlechtlich|same sex
+verheiratet|married
+ledig|single
+geschieden|divorced
+unverheiratet|unmarried
+
+Deutsch|English
+---|---
+alt, älter, am ältesten|old, older, oldest
+groß, größer, am größten|large/tall, larger/taller, largest/tallest
+interessant, interessanter, am interessantesten|interesting, more interesting, most interesting
+jung, jünger, am jüngsten|young, younger, youngest
+klein, kleiner, am kleinsten|small/short, smaller/shorter, smallest/shortest
+langweilig, langweiliger, am langweiligsten|boring, more boring, most boring
+ledig, --, --|single (unmarried)
+verschieden, --, --|assorted
+vollständig, vollständiger, am vollständigsten|complete, more complete, most complete
+
+### Fragewörter
+
+Deutsch|English
+---|---
+was|what
+wer|who
+wann|when
+wie|how
+wo|where
+woher|from where
+wohin|to where
+warum|why
+wie viel|how many
+
+### das Wetter
+
+Deutsch|English
+---|---
+(im) Frühling|(in the) spring
+(im) Herbst|(in the) autumn
+(im) Sommer|(in the) summer
+(im) Winter|(in the) winter
+das Blitzen (n/a)|lightning
+das Gewitter(-)|thunderstorm
+der Donner (n/a)|thunder
+der Nebel(-)|fog
+der Regen(-)|rain
+der Regenbogen(-)|rainbow
+der Schauer(-)|rain shower
+der Schnee (n/a)|snow
+der Wind(-e)|wind
+die Sonne(-n)|sun
+die Temperatur(-en)|temperature
+bedeckt|overcast
+feucht|damp
+heiß|hot
+heiter|partly sunny/clear
+kalt|cold
+kühl|cool
+mies|rotten/lousy
+naß|wet
+nebelig|foggy
+schlecht|bad
+schwül|humid
+sonnig|sunny
+stürmisch|stormy
+trocken|dry
+windig|windy
+wolkig|cloudy
+
 ## Modul 4
 
 ### Nomen

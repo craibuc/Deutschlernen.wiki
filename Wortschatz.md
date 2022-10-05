@@ -84,3 +84,123 @@ Deutsch|English
 ---|---
 wohin|where to
 wohl|likely
+
+## Modul 5 Wortschatz
+
+### Nomen
+
+Deutsch|English
+---|---
+der Anfang, die Anfänge|the beginning
+das Auto, die Autos [mit dem Auto]|the car [by car]
+die Bahn, die Bahnen [mit der Bahn]|the railway, train [by train
+der Brief, die Briefe|the letter
+der Bus, die Busse [mit dem Bus]|the bus [by bus]
+der Eindruck, die Eindrücke|the impression
+die Etappe, die Etappen|the stage, step
+das Fahrrad, die Fahrräder [mit dem Rad]|the bike [by bike]
+das Flugzeug, die Flugzeuge	[mit dem Flugzeug]|the airplane [by airplane]
+die Landkarte, die Landkarten|the map
+die Meinung, die Meinungen|the opinion
+das Reiseziel, die Reiseziele|the travel destination
+die Reise, die Reisen|the trip
+das Reisen|the travel
+der Reisebericht, die Reiseberichte|the travelogue
+der Schiff, die Schiffe [mit dem Schiff]|the boat, [by boat]
+die Umwelt|the environment
+der Urlaub|the vacation
+die Vergangenheit|the past
+die Zukunft|the future
+der Erfinder/die Erfinderin, die Erfinder/die Erfinderinnen|the innovator
+die Erfindung, die Erfindungen|the invention
+der Entdecker, die Entdeckerin; die Entdecker/die Entdeckerinnen|the discoverer
+die Entdeckung, die Entdeckungen|the discovery
+die Forschung|the scientific research
+der Forscher/die Forscherin; die Forscher/die Forscherinnen|the researcher
+die Wissenschaft|the science
+der Wissenschaftler/die Wissenschaftler; die Wissenschaftler/die Wissenschaftlerinnen|the scientist/researcher
+
+### Verben
+
+Deutsch|English
+---|---
+anfangen, fängt an, fing an, hat angefangen|to begin, to start
+anhören, hört an, hörte an, hat angehört|to listen to
+anrufen, ruft an, rief an, hat angerufen|to call up (telephone)
+arbeiten, arbeitet, arbeitete, hat gearbeitet|to work
+beeinflussen, beeinflusst, beeinflusste, hat beeinflusst|to influence
+besichtigen, besichtigt, besichtigte, hat besichtigt|to sightsee
+besuchen, besucht, besuchte, hat besucht|to visit
+brauchen, braucht, brauchte, hat gebraucht|to need
+danken, dankt, dankte, hat gedankt|to thank (dative verb!)
+dauern, dauert, dauerte, hat gedauert|to last, take (a certain amount of time)
+entdecken, entdeckt, entdeckte, hat entdeckt|to discover
+entwerfen, entwirft, entwarf, hat entworfen|to design
+entwickeln, entwickelt, entwickelte, hat entwickelt|to develop
+erfinden, erfindet, erfand, hat erfunden|to invent
+fotografieren, fotografiert, fotografierte, hat fotografiert|to photograph
+forschen, forscht, forschte, hat geforscht|to research
+sich freuen auf +AKK, freut sich auf, freute sich auf, hat sich auf ... gefreut|to look forward to
+ein Foto machen, macht ein Foto, machte ein Foto, hat ein Foto gemacht|to take a photo
+geben, gibt, gab, hat gegeben|to give (with dative!)
+gewinnen, gewinnt, gewann, hat gewonnen|to win
+haben, hat, hatte, hat gehabt|to have, has, had, has had
+herunterladen, lädt herunter, lud herunter, hat heruntergeladen|to download
+hochladen, lädt hoch, lud hoch, hat hochgeladen|to upload
+kaufen, kauft, kaufte, hat gekauft|to buy
+kennen, kennt, kannte, hat gekannt|to know a person or place
+leben, lebt, lebte, hat gelebt|to live
+lesen, liest, las, hat gelesen|to read
+machen, macht, machte, hat gemacht|to do, to make
+messen, misst, maß, hat gemessen|to measure
+passieren, passiert, passierte, ist passiert|to happen, to occur
+vermessen, vermisst, vermaß, hat vermessen|to measure, survey
+schreiben, schreibt, schrieb, hat geschrieben|to write
+sehen, sieht, sah, hat gesehen|to see
+studieren, studiert, studierte, hat studiert|to study
+sich treffen mit, trifft sich mit, traf sich mit, hat sich mit...getroffen|to meet up
+verbessern, verbessert, verbesserte, hat verbessert|to better, to improve
+wissen, weiß, wusste, hat gewusst|to know (a fact)
+wohnen, wohnt, wohnte, hat gewohnt|to live
+zurückbringen, er bringt zurück, brachte zurück, hat zurückgebracht|to bring (something) back
+bleiben, bleibt, blieb, ist geblieben|to stay
+fahren, fährt, fuhr, ist gefahren|to drive
+fliegen, fliegt, flog, ist geflogen|to fly
+gehen, geht, ging, ist gegangen|to go
+kommen, kommt, kam, ist gekommen|to come|
+ankommen, kommt an, kam an, ist angekommen|to arrive
+mitkommen, kommt mit, kam mit, ist mitgekommen|to come with
+laufen, läuft, lief, ist gelaufen|to run
+reisen, reist, reiste, ist gereist|to travel
+schwimmen, schwimmt, schwamm, ist geschwommen|to swim
+sein, ist, war, ist gewesen|to be
+(auf einen Berg) steigen, steigt, stieg, ist gestiegen|to hike up a mountain
+sterben, stirbt, starb, ist gestorben|to die
+
+### Adjektiven
+
+Deutsch|English
+---|---
+angenehm__, angenehmer__, angenehmst__/am angenehmsten|pleasant
+bekannt__, bekannter__, bekanntest__/am bekanntesten|well-known
+beliebt__, beliebter__, beliebtest__/am beliebtesten|popular
+effektiv__, effektiver__, effektivst__/am effektivsten|effective
+gesprächig__, gesprächiger__, gesprächigst__/am gesprächigsten|chatty, communicative
+glücklich__, glücklicher, glücklichst__/am glücklichsten|happy
+gut__, besser, best__/am besten|good, better, best
+leicht__, leichter__, leichtest__/am leichtesten|easy
+regelmäßig__, regelmäßiger__, regelmäßigst__/am regelmäßigsten|regularly
+relevant_, relevanter_, relevantest/am relevantesten|relevant
+ruhig_, ruhiger_, ruhigst__/am ruhigsten|quiet, still
+schwer_, schwerer__, schwerst__/am schwersten|difficult
+stolz|proud
+wichtig_, wichtiger_, wichtigst__/am wichtigsten|important
+zeitgenössisch|contemporary
+
+### Konjunktionen
+
+Deutsch|English
+---|---
+weil|because
+als|(when - singular even in the past)
+wenn|(when as in whenever, recurring event)

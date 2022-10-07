@@ -143,154 +143,156 @@ zurückbringen|to bring (something) back||zu|schwache||||||
 zusammenleben|cohabitate|zusammen||||||||
 
 ## Perfekt
-### Haben
+### haben
 
-Verb|English|Trennbarpräfix|Untrennbarpräfix|Augenblicke|Type|Hilfsverb|Perfektpartizip|Pattern
----|---|---|---|---|---|---|---|---
-abhängen||ab|||starke|haben|abgehängt|partizip + ge + infinitive
-abholen||ab|||schwache|haben|abgeholt|partizip + ge + stem + t
-abnehmen|lose weight|ab||M4|schwache|haben|abgenommen|partizip + ge + infinitive[e -> o][h -> m]
-anfangen||an|||starke|haben|angefangen|partizip + ge + infinitive
-anfangen|to begin; to start|an||M5|starke|haben|angefangen|partizip + ge + infinitive
-anhören|to listen to|an||M5|schwache|haben|angehört|partizip + ge + stem + t
-anrufen|to telephone|an||M5||haben|angerufen|partizip + ge + infinitive
-ansprechen||an|||starke|haben|angesprochen|partizip + ge + infinitive[e -> o]
-arbeiten|to work|||M2|schwache|haben|gearbeitet|ge + stem + t
-aufhören||auf|||schwache|haben|aufgehört|ge + stem + t
-aufschreiben|Write down|auf||M4|starke|haben|aufgeschrieben|partizip + ge + infinitive
-ausmachen||aus|||schwache|haben|ausgemacht|partizip + ge + stem + t
-aussehen||aus|||starke|haben|ausgesehen|partizip + ge + infinitive
-beeinflussen|to influence||be|M5|schwache|haben|beeinflusst|partizip + stem + t
-benutzen|use; take||be|M2|schwache|haben|benutzt|partizip + stem + t
-beschreiben|describe||be|M2|starke|haben|beschreiben|partizip + infinitive
-besichtigen|sightsee||be|M5|schwache|haben|besichtigt|partizip + stem + t
-besprechen|discuss||be|M4|starke|haben|besprochen|partizip + infinitive[e -> o]
-bestellen|to order; to buy||be||schwache|haben|bestellt|partizip + stem + t
-besuchen|to visit||be|M5|schwache|haben|besucht|partizip + stem + t
-bewegen (sich)|to move||be|M4|schwache|haben|bewegt|partizip + stem + t
-brauchen|to need|||M5|schwache|haben|gebraucht|ge + stem + t
-buchstabieren|to spell|||M1|gemischt|haben|buchstabiert|stem + t
-checken|to check||||schwache|haben|gecheckt|ge + stem + t
-danken|to thank|||M5|schwache|haben|gedankt|ge + stem + t
-dauern|to last; take|||M5|schwache|haben|gedauert|ge + stem + t
-denken|to think|||M4|gemischt|haben|gedacht|ge + infinitive[e -> a][k -> ch]
-diskutieren|to discuss||||gemischt|haben|diskutiert|stem + t
-duschen (sich)|to wash (oneself)|||M4|schwache|haben|geduscht|ge + stem + t
-einkaufen|to shop|ein||M5|schwache|haben|eingekauft|partizip + ge + stem + t
-entdecken|to discover||ent|M5|schwache|haben|entdeckt|partizip + stem + t
-entspannen (sich)|to relax||ent|M4|schwache|haben|entspannt|partizip + stem + t
-entwerfen|to design||ent|M5||haben|entworfen|partizip + infinitive[e -> o]
-entwickeln|to develop||ent|M5|schwache|haben|entwickelt|partizip + stem + t
-erfahren|experience||er|M4||haben|erfahren|partizip + infinitive
-erfinden|to invent||er|M5|starke|haben|erfunden|partizip + infinitive[I -> u]
-erholen (sich)|to recover||er|M4|schwache|haben|erholt|partizip + stem + t
-erzählen|to tell/share||er||schwache|haben|erzählt|partizip + stem + t
-essen|to eat||||starke|haben|gegessen|ge + infinitive
-fernsehen|to watch tv||||starke|haben|ferngesehen|partizip + ge + infinitive
-finden|to find||||starke|haben|gefunden|ge + infinitive[I -> u]
-forschen|to research|||M5|schwache|haben|geforscht|ge + stem + t
-fotografieren|to photograph|||M5|gemischt|haben|fotografiert|stem + t
-fragen|to ask||||schwache|haben|gefragt|ge + stem + t
-geben|to give|||M5|starke|haben|gegeben|ge + infinitive
-gewinnen|to win|||M5|starke|haben|gewonnen|ge + infinitive[i -> o]
-glauben|believe/think/feel||||schwache|haben|geglaubt|ge + stem + t
-haben|have|||M2|schwache|haben|gehabt|ge + stem + t
-heiraten|marry||||schwache|haben|geheiratet|ge + stem + t
-heißen|call/name|||M1||haben|geheißt|ge + stem + t
-helfen|help/assist||||starke|haben|geholfen|ge + infinitive[e -> o]
-herunterladen|download||herunter|M5||haben|heruntergeladen|partizip + ge + infinitive
-hochladen|upload||hoch|M5||haben|hochgeladen|partizip + ge + infinitive
-interessieren|interest|||M2|gemischt|haben|interessiert|stem + t
-joggen|jog||||schwache|haben|gejoggt|ge + stem + t
-kaufen|to buy|||M5|schwache|haben|gekauft|ge + stem + t
-kennen|to know a person or place|||M5|gemischt|haben|gekannt|ge + stem[e -> a] + t
-kennenlernen||kennen|||schwache|haben|kennengelernt|partizip + ge + stem + t
-können|can/may|||M2|gemischt|haben|gekonnt|ge + stem[ö -> o] + t
-leben|to live|||M5|schwache|haben|gelebt|ge + stem + t
-lernen|learn|||M2|schwache|haben|gelernt|ge + stem + t
-lesen|to read|||M1|starke|haben|gelesen|ge + infinitive
-lieben|love||||schwache|haben|geliebt|ge + stem + t
-machen|to do; to make|||M1|schwache|haben|gemacht|ge + stem + t
-messen|to measure|||M5||haben|gemessen|ge + infinitive
-müssen|must|||M2|gemischt|haben|gemußt|ge + infinitive[ü -> u] + t
-öffnen|open||||schwache|haben|geöffnet|ge + stem + t
-passen|fit/suit|||M4|schwache|haben|gepasst|ge + stem + t
-rasieren (sich)|shave||||gemischt|haben|rasiert|stem + t
-reden|talk/speak/discuss||||schwache|haben|geredet|ge + stem + t
-sagen|say/tell/know|||M1|schwache|haben|gesagt|ge + stem + t
-scheinen|shine||||starke|haben|geschienen|ge + infinitive
-schminken (sich)||||M4|schwache|haben|geschminkt|ge + stem + t
-schneien|snow||||schwache|haben|geschneit|ge + stem + t
-schreiben|to write|||M1|starke|haben|geschrieben|ge + infinitive
-sehen|to see|||M2|starke|haben|gesehen|ge + infinitive
-sollen|should|||M2|schwache|haben|gesollt|ge + stem + t
-spielen|play|||M1|schwache|haben|gespielt|ge + stem + t
-sprechen|to speak|||M1|starke|haben|gesprochen|ge + infinitive[e -> o]
-stellen|provide;make;place||||schwache|haben|gestellt|ge + stem + t
-studieren|to study|||M2|gemischt|haben|studiert|stem + t
-suchen|search/seek/find||||schwache|haben|gesucht|ge + stem + t
-tanzen|dance||||schwache|haben|getanzt|ge + stem + t
-tragen|wear||||starke|haben|getragen|ge + infinitive
-trainieren|train|||M4|schwache|haben|trainiert|stem + t
-treffen|meet|||M2|starke|haben|getroffen|ge + infinitive[e -> o]
-treiben|drive|||M4|starke|haben|getrieben|ge + infinitive
-trinken|drink||||starke|haben|getrunken|ge + infinitive[i -> u]
-tun|do;work;take||||starke|haben|getan|ge + stem[u -> a]
-verbessern|to better; to improve||ver|M5||haben|verbessert|partizip + stem + t
-verdienen|earn;deserve||ver||schwache|haben|verdient|partizip + stem + t
-vergleichen|compare||ver|M4||haben|vergleichen|partizip + infinitive
-verkaufen|sell||ver||schwache|haben|verkauft|partizip + stem + t
-verlieben (sich)|fall in love||ver||schwache|haben|verliebt|partizip + stem + t
-vermessen|to measure; survey||ver|M5||haben|vermessen|partizip + infinitive
-verstehen|understand||ver|M2|starke|haben|verstanden|partizip + ge + infinitive[e -> a][h -> nd]
-versuchen|try||ver|M4|schwache|haben|versucht|partizip + stem + t
-warten|wait||||schwache|haben|gewartet|ge + stem + t
-wissen|to know (a fact)|||M2|gemischt|haben|gewusst|ge + stem[I -> u] + t
-wohnen|to live|||M1|schwache|haben|gewohnt|ge + stem + t
-wollen|want|||M2|schwache|haben|gewollt|ge + stem + t
-zeigen|show|||M4|schwache|haben|gezeigt|ge + stem + t
-zunehmen|gain weight||zu|M4||haben|zugenommen|partizip + ge + infinitive[e -> o][h -> nd]
-zurückbringen|to bring (something) back||zu|M5||haben|zurückgebracht|partizip + ge + stem[I -> a] + t
-zusammenleben|cohabitate|zusammen|||schwache|haben|zusammengelebt|partizip + ge + stem + t
+Infinitiv|Hilfsverb|Perfektpartizip|Pattern
+---|---|---|---
+ab.hängen|haben|abgehängt|partizip + ge + infinitive
+ab.holen|haben|abgeholt|partizip + ge + stem + t
+ab.nehmen|haben|abgenommen|partizip + ge + infinitive[e -> o][h -> m]
+an.fangen|haben|angefangen|partizip + ge + infinitive
+an.hören|haben|angehört|partizip + ge + stem + t
+an.rufen|haben|angerufen|partizip + ge + infinitive
+an.sprechen|haben|angesprochen|partizip + ge + infinitive[e -> o]
+arbeiten|haben|gearbeitet|ge + stem + t
+auf.hören|haben|aufgehört|ge + stem + t
+auf.schreiben|haben|aufgeschrieben|partizip + ge + infinitive
+aus.machen|haben|ausgemacht|partizip + ge + stem + t
+aus.sehen|haben|ausgesehen|partizip + ge + infinitive
+beeinflussen|haben|beeinflusst|partizip + stem + t
+beginnen|haben|begonnen|partizip + infinitive[e -> o]
+bekommen|haben|bekommen|partizip + infinitive
+benutzen|haben|benutzt|partizip + stem + t
+beschreiben|haben|beschreiben|partizip + infinitive
+besichtigen|haben|besichtigt|partizip + stem + t
+besprechen|haben|besprochen|partizip + infinitive[e -> o]
+bestellen|haben|bestellt|partizip + stem + t
+besuchen|haben|besucht|partizip + stem + t
+bewegen (sich)|haben|bewegt|partizip + stem + t
+brauchen|haben|gebraucht|ge + stem + t
+buchstabieren|haben|buchstabiert|stem + t
+checken|haben|gecheckt|ge + stem + t
+danken|haben|gedankt|ge + stem + t
+dauern|haben|gedauert|ge + stem + t
+denken|haben|gedacht|ge + infinitive[e -> a][k -> ch]
+diskutieren|haben|diskutiert|stem + t
+duschen (sich)|haben|geduscht|ge + stem + t
+ein.kaufen|haben|eingekauft|partizip + ge + stem + t
+entdecken|haben|entdeckt|partizip + stem + t
+entspannen (sich)|haben|entspannt|partizip + stem + t
+entwerfen|haben|entworfen|partizip + infinitive[e -> o]
+entwickeln|haben|entwickelt|partizip + stem + t
+erfahren|haben|erfahren|partizip + infinitive
+erfinden|haben|erfunden|partizip + infinitive[I -> u]
+erholen (sich)|haben|erholt|partizip + stem + t
+erzählen|haben|erzählt|partizip + stem + t
+essen|haben|gegessen|ge + infinitive
+fern.sehen|haben|ferngesehen|partizip + ge + infinitive
+finden|haben|gefunden|ge + infinitive[I -> u]
+forschen|haben|geforscht|ge + stem + t
+fotografieren|haben|fotografiert|stem + t
+fragen|haben|gefragt|ge + stem + t
+geben|haben|gegeben|ge + infinitive
+gewinnen|haben|gewonnen|ge + infinitive[i -> o]
+glauben|haben|geglaubt|ge + stem + t
+haben|haben|gehabt|ge + stem + t
+heiraten|haben|geheiratet|ge + stem + t
+heißen|haben|geheißt|ge + stem + t
+helfen|haben|geholfen|ge + infinitive[e -> o]
+herunterladen|haben|heruntergeladen|partizip + ge + infinitive
+hoch.laden|haben|hochgeladen|partizip + ge + infinitive
+interessieren|haben|interessiert|stem + t
+joggen|haben|gejoggt|ge + stem + t
+kaufen|haben|gekauft|ge + stem + t
+kennen|haben|gekannt|ge + stem[e -> a] + t
+kennen.lernen|haben|kennengelernt|partizip + ge + stem + t
+können|haben|gekonnt|ge + stem[ö -> o] + t
+leben|haben|gelebt|ge + stem + t
+lernen|haben|gelernt|ge + stem + t
+lesen|haben|gelesen|ge + infinitive
+lieben|haben|geliebt|ge + stem + t
+machen|haben|gemacht|ge + stem + t
+messen|haben|gemessen|ge + infinitive
+müssen|haben|gemußt|ge + infinitive[ü -> u] + t
+öffnen|haben|geöffnet|ge + stem + t
+passen|haben|gepasst|ge + stem + t
+rasieren (sich)|haben|rasiert|stem + t
+reden|haben|geredet|ge + stem + t
+sagen|haben|gesagt|ge + stem + t
+scheinen|haben|geschienen|ge + infinitive
+schminken (sich)|haben|geschminkt|ge + stem + t
+schneien|haben|geschneit|ge + stem + t
+schreiben|haben|geschrieben|ge + infinitive
+sehen|haben|gesehen|ge + infinitive
+sollen|haben|gesollt|ge + stem + t
+spielen|haben|gespielt|ge + stem + t
+sprechen|haben|gesprochen|ge + infinitive[e -> o]
+stellen|haben|gestellt|ge + stem + t
+studieren|haben|studiert|stem + t
+suchen|haben|gesucht|ge + stem + t
+tanzen|haben|getanzt|ge + stem + t
+tragen|haben|getragen|ge + infinitive
+trainieren|haben|trainiert|stem + t
+treffen|haben|getroffen|ge + infinitive[e -> o]
+treiben|haben|getrieben|ge + infinitive
+trinken|haben|getrunken|ge + infinitive[i -> u]
+tun|haben|getan|ge + stem[u -> a]
+verbessern|haben|verbessert|partizip + stem + t
+verdienen|haben|verdient|partizip + stem + t
+vergessen|haben|vergessen|partizip + infinitive
+vergleichen|haben|vergleichen|partizip + infinitive
+verkaufen|haben|verkauft|partizip + stem + t
+verlieben (sich)|haben|verliebt|partizip + stem + t
+verlieren|haben|verloren|partizip + infinitive[ie -> o]
+vermessen|haben|vermessen|partizip + infinitive
+verstehen|haben|verstanden|partizip + ge + infinitive[e -> a][h -> nd]
+versuchen|haben|versucht|partizip + stem + t
+warten|haben|gewartet|ge + stem + t
+wissen|haben|gewusst|ge + stem[I -> u] + t
+wohnen|haben|gewohnt|ge + stem + t
+wollen|haben|gewollt|ge + stem + t
+zeigen|haben|gezeigt|ge + stem + t
+zu.nehmen|haben|zugenommen|partizip + ge + infinitive[e -> o][h -> nd]
+zurück.bringen|haben|zurückgebracht|partizip + ge + stem[I -> a] + t
+zusammen.leben|haben|zusammengelebt|partizip + ge + stem + t
 
-### Sein
+### sein
 
-Verb|English|Trennbarpräfix|Untrennbarpräfix|Augenblicke|Type|Hilfsverb|Perfektpartizip|Pattern
----|---|---|---|---|---|---|---|---
-ankommen|to arrive|an||M5|starke|sein|angekommen|partizip + ge + infinitive
-ankommen||an|||starke|sein|angekommen|partizip + ge + infinitive
-anziehen (sich)|dress|an||M4|starke|sein|angezogen|partizip + ge + infinitive[ie -> o][h -> g]
-aufgeben||auf|||starke|sein|aufgegeben|partizip + ge + infinitive
-aufstehen||auf|||starke|sein|aufgestanden|partizip + ge + infinitive[e -> a][h -> nd]
-aufwachen||auf|||schwache|sein|aufgewacht|partizip + ge + stem + t
-ausgeben||aus|||starke|sein|ausgegeben|partizip + ge + infinitive
-ausgehen||aus|||starke|sein|ausgegangen|partizip + ge + infinitive[e -> a][h -> ng]
-ausziehen (sich)|undress|aus||M4|starke|sein|ausgezogen|Partizip + ge + infinitive[ie -> o][h -> g]
-bleiben|to stay|||M4|starke|sein|geblieben|ge + infinitive
-einladen|to invite|ein|||starke|sein|eingeladen|partizip + ge + stem + t
-einschlafen|to sleep|ein|||starke|sein|eingeschlafen|partizip + infinitive
-fahren|to drive|||M2|starke|sein|gefahren|ge + infinitive
-fallen|to fall||||starke|sein|gefallen|ge + infinitive
-fliegen|to fly|||M5|starke|sein|geflogen|ge + infinitive[Ie -> o]
-gehen|to go|||M5|starke|sein|gegangen|ge + infinitive[e -> a][h -> ng]
-kommen|to come|||M1|starke|sein|gekommen|ge + infinitive
-laufen|to run|||M2|starke|sein|gelaufen|ge + infinitive
-losfahren|go;leave|los|||starke|sein|losgefahren|partizip + ge + infinitive
-mitbringen|bring|mit|||gemischt|sein|mitgebracht|partizip + ge + stem + t
-mitkommen|to come with|mit||M5||sein|mitgekommen|partizip + ge + infinitive
-mitnehmen|bring/take|mit|||starke|sein|mitgenommen|partizip + ge + infinitive[e -> o][h -> m]
-nehmen|bring/take||||starke|sein|genommen|ge + infinitive[e -> o][h -> m]
-passieren|to happen; to occur|||M5|gemischt|sein|passiert|stem + t
-regnen|rain||||schwache|sein|geregnet|ge + stem + t
-reisen|travel|||M2|schwache|sein|gereist|ge + stem + t
-reiten|ride a horse||||starke|sein|geritten|ge + stem[ei -> i] + t
-schwimmen|to swim|||M4|starke|sein|geschwommen|ge + infinitive[e -> o]
-segeln|sail||||schwache|sein|gesegelt|ge + stem + t
-sein|to be|||M1|starke|sein|gewesen|complex
-stehen|stand|||M4|starke|sein|gestanden|ge + infinitive[e -> a][h -> nd]
-sterben|to die|||M5|starke|sein|gestorben|ge + infinitive[e -> o]
-wandern|hike||||schwache|sein|gewandert|ge + stem + t
-werden|be;will;become|||M2|starke|sein|geworden|ge + infinitive[e -> o]
+Infinitiv|Hilfsverb|Perfektpartizip|Pattern
+---|---|---|---
+an.kommen|sein|angekommen|partizip + ge + infinitive
+an.ziehen (sich)|sein|angezogen|partizip + ge + infinitive[ie -> o][h -> g]
+auf.geben|sein|aufgegeben|partizip + ge + infinitive
+auf.stehen|sein|aufgestanden|partizip + ge + infinitive[e -> a][h -> nd]
+auf.wachen|sein|aufgewacht|partizip + ge + stem + t
+aus.geben|sein|ausgegeben|partizip + ge + infinitive
+aus.gehen|sein|ausgegangen|partizip + ge + infinitive[e -> a][h -> ng]
+aus.ziehen (sich)|sein|ausgezogen|Partizip + ge + infinitive[ie -> o][h -> g]
+bleiben|sein|geblieben|ge + infinitive
+ein.laden|sein|eingeladen|partizip + ge + stem + t
+ein.schlafen|sein|eingeschlafen|partizip + infinitive
+fahren|sein|gefahren|ge + infinitive
+fallen|sein|gefallen|ge + infinitive
+fliegen|sein|geflogen|ge + infinitive[Ie -> o]
+gehen|sein|gegangen|ge + infinitive[e -> a][h -> ng]
+kommen|sein|gekommen|ge + infinitive
+laufen|sein|gelaufen|ge + infinitive
+los.fahren|sein|losgefahren|partizip + ge + infinitive
+mit.bringen|sein|mitgebracht|partizip + ge + stem + t
+mit.kommen|sein|mitgekommen|partizip + ge + infinitive
+mit.nehmen|sein|mitgenommen|partizip + ge + infinitive[e -> o][h -> m]
+nehmen|sein|genommen|ge + infinitive[e -> o][h -> m]
+passieren|sein|passiert|stem + t
+regnen|sein|geregnet|ge + stem + t
+reisen|sein|gereist|ge + stem + t
+reiten|sein|geritten|ge + stem[ei -> i] + t
+schwimmen|sein|geschwommen|ge + infinitive[e -> o]
+segeln|sein|gesegelt|ge + stem + t
+sein|sein|gewesen|complex
+stehen|sein|gestanden|ge + infinitive[e -> a][h -> nd]
+sterben|sein|gestorben|ge + infinitive[e -> o]
+wandern|sein|gewandert|ge + stem + t
+werden|sein|geworden|ge + infinitive[e -> o]
 
 ## Präteritum
 

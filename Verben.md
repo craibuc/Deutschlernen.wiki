@@ -142,7 +142,7 @@ zunehmen|gain weight||zu|||||||
 zurückbringen|to bring (something) back||zu|schwache||||||
 zusammenleben|cohabitate|zusammen||||||||
 
-## Prefekt
+## Perfekt
 ### Haben
 
 Verb|English|Trennbarpräfix|Untrennbarpräfix|Augenblicke|Type|Hilfsverb|Perfektpartizip|Pattern
@@ -291,3 +291,135 @@ stehen|stand|||M4|starke|sein|gestanden|ge + infinitive[e -> a][h -> nd]
 sterben|to die|||M5|starke|sein|gestorben|ge + infinitive[e -> o]
 wandern|hike||||schwache|sein|gewandert|ge + stem + t
 werden|be;will;become|||M2|starke|sein|geworden|ge + infinitive[e -> o]
+
+## Präteritum
+
+Infinitiv|1s|2s|3s|1p|2p|3p
+---|---|---|---|---|---|---
+ab.hängen|hing ab|hingst ab|hing ab|hingen ab|hingt ab|hingen ab
+ab.holen|holte ab|holtest ab|holte ab|holten ab|holtet ab|holten ab
+ab.nehmen|nehmte ab|nehmtest ab|nehmte ab|nehmten ab|nehmtet ab|nehmten ab
+an.fangen|fangte an|fangtest an|fangte an|fangten an|fangtet an|fangten an
+an.hören|hörte an|hörtest an|hörte an|hörten an|hörtet an|hörten an
+an.kommen|kommte an|kommtest an|kommte an|kommten an|kommtet an|kommten an
+an.rufen|rufte an|ruftest an|rufte an|ruften an|ruftet an|ruften an
+an.sprechen|sprechte an|sprechtest an|sprechte an|sprechten an|sprechtet an|sprechten an
+arbeiten|arbeitte|arbeittest|arbeitte|arbeitten|arbeittet|arbeitten
+auf.geben|gebte auf|gebtest auf|gebte auf|gebten auf|gebtet auf|gebten auf
+auf.hören|hörte auf|hörtest auf|hörte auf|hörten auf|hörtet auf|hörten auf
+auf.schreiben|schreibte auf|schreibtest auf|schreibte auf|schreibten auf|schreibtet auf|schreibten auf
+auf.stehen|stehte auf|stehtest auf|stehte auf|stehten auf|stehtet auf|stehten auf
+auf.wachen|wachte auf|wachtest auf|wachte auf|wachten auf|wachtet auf|wachten auf
+aus.geben|gebte aus|gebtest aus|gebte aus|gebten aus|gebtet aus|gebten aus
+aus.gehen|gehte aus|gehtest aus|gehte aus|gehten aus|gehtet aus|gehten aus
+aus.machen|machte aus|machtest aus|machte aus|machten aus|machtet aus|machten aus
+aus.sehen|sehte aus|sehtest aus|sehte aus|sehten aus|sehtet aus|sehten aus
+beeinflussen|beeinflusste|beeinflusstest|beeinflusste|beeinflussten|beeinflusstet|beeinflussten
+benutzen|butzte|butztest|butzte|butzten|butztet|butzten
+beschreiben|beschreib|beschreibst|beschreib|beschreiben|beschreibt|beschreiben
+besichtigen|besichtigte|besichtigtest|besichtigte|besichtigten|besichtigtet|besichtigten
+besprechen|besprach|besprachst|besprach|besprachen|bespracht|besprachen
+bestellen|bestellte|bestelltest|bestellte|bestellten|bestelltet|bestellten
+besuchen|besuchte|besuchtest|besuchte|besuchten|besuchtet|besuchten
+bleiben|bleibte|bleibtest|bleibte|bleibten|bleibtet|bleibten
+brauchen|brauchte|brauchtest|brauchte|brauchten|brauchtet|brauchten
+buchstabieren|buchstabierte|buchstabiertest|buchstabierte|buchstabierten|buchstabiertet|buchstabierten
+checken|checkte|checktest|checkte|checkten|checktet|checkten
+danken|dankte|danktest|dankte|dankten|danktet|dankten
+dauern|dauernte|dauerntest|dauernte|dauernten|dauerntet|dauernten
+denken|dachte|dachtest|dachte|dachten|dachtet|dachten
+diskutieren|diskutierte|diskutiertest|diskutierte|diskutierten|diskutiertet|diskutierten
+ein.kaufen|kaufte ein|kauftest ein|kaufte ein|kauften ein|kauftet ein|kauften ein
+ein.laden|ladte ein|ladtest ein|ladte ein|ladten ein|ladtet ein|ladten ein
+ein.schlafen|schlafte ein|schlaftest ein|schlafte ein|schlaften ein|schlaftet ein|schlaften ein
+entdecken|tdeckte|tdecktest|tdeckte|tdeckten|tdecktet|tdeckten
+entwerfen|twerfte|twerftest|twerfte|twerften|twerftet|twerften
+entwickeln|twickelnte|twickelntest|twickelnte|twickelnten|twickelntet|twickelnten
+erfahren|erfahrte|erfahrtest|erfahrte|erfahrten|erfahrtet|erfahrten
+erfinden|erfindte|erfindtest|erfindte|erfindten|erfindtet|erfindten
+erzählen|erzählte|erzähltest|erzählte|erzählten|erzähltet|erzählten
+essen|aß|aßest|aß|aßen|aßt|aßen
+fahren|fuhr|fuhrst|fuhr|fuhren|fuhrt|fuhren
+fallen|fiel|fielst|fiel|fielen|fielt|fielen
+fern.sehen|sah fern|sahst fern|sah fern|sahen fern|saht fern|sahen fern
+finden|fand|fandst|fand|fanden|fandet|fanden
+fliegen|flog|flogst|flog|flogen|floget|flogen
+forschen|forschte|forschtest|forschte|forschten|forschtet|forschten
+fotografieren|fotografierte|fotografiertest|fotografierte|fotografierten|fotografiertet|fotografierten
+fragen|fragte|fragtest|fragte|fragten|fragtet|fragten
+geben|gab|gabst|gab|gaben|gabt|gaben
+gehen|ging|gingst|ging|gingen|gingt|gingen
+gewinnen|gewann|gewannst|gewann|gewannen|gewannt|gewannen
+glauben|glaubte|glaubtest|glaubte|glaubten|glaubtet|glaubten
+haben|hatte|hattest|hatte|hatten|hattet|hatten
+heiraten|heiratte|heirattest|heiratte|heiratten|heirattet|heiratten
+heißen|heiß|heißt|heiß|heißen|heißt|heißen
+helfen|half|halfst|half|halfen|halft|halfen
+hoch.laden|ladte hoch|ladtest hoch|ladte hoch|ladten hoch|ladtet hoch|ladten hoch
+interessieren|interessierte|interessiertest|interessierte|interessierten|interessiertet|interessierten
+joggen|joggte|joggtest|joggte|joggten|joggtet|joggten
+kaufen|kaufte|kauftest|kaufte|kauften|kauftet|kauften
+kennen|knte|kntest|knte|knten|kntet|knten
+kennen.lernen|lernte kennen|lerntest kennen|lernte kennen|lernten kennen|lerntet kennen|lernten kennen
+kommen|kam|kamst|kam|kamen|kamt|kamen
+können|konnte|konntest|konnte|konnten|konntet|konnten
+laufen|lief|liefst|lief|liefen|lieft|liefen
+leben|lebte|lebtest|lebte|lebten|lebtet|lebten
+lernen|lernte|lerntest|lernte|lernten|lerntet|lernten
+lesen|las|lasst|las|lasen|last|lasen
+lieben|liebte|liebtest|liebte|liebten|liebtet|liebten
+los.fahren|fuhr los|fuhrst los|fuhr los|fuhren los|fuhrt los|fuhren los
+machen|machte|machtest|machte|machten|machtet|machten
+messen|maß|maßest|maß|maßen|maßt|maßen
+mit.bringen|brachte mit|brachtest mit|brachte mit|brachten mit|brachtet mit|brachten mit
+mit.kommen|kam mit|kamst mit|kam mit|kamen mit|kamt mit|kamen mit
+mit.nehmen|nahm mit|nahmst mit|nahm mit|nahmen mit|nahmt mit|nahmen mit
+müssen|musste|musstest|musste|mussten|musstet|mussten
+nehmen|nahm|nahmst|nahm|nahmen|nahmt|nahmen
+öffnen|öffnte|öffntest|öffnte|öffnten|öffntet|öffnten
+passen|passte|passtest|passte|passten|passtet|passten
+passieren|passierte|passiertest|passierte|passierten|passiertet|passierten
+reden|redete|redetest|redete|redeten|redetet|redeten
+regnen|regnte|regntest|regnte|regnten|regntet|regnten
+reisen|reiste|reistest|reiste|reisten|reistet|reisten
+reiten|ritt|rittest|ritt|ritten|rittet|ritten
+sagen|sagte|sagtest|sagte|sagten|sagtet|sagten
+scheinen|schein|scheinest|schein|scheinen|scheinet|scheinen
+schneien|schneite|schneitest|schneite|schneiten|schneitet|schneiten
+schreiben|schreib|schreibst|schreib|schreiben|schreibt|schreiben
+schwimmen|schwamm|schwammst|schwamm|schwammen|schwammt|schwammen
+segeln|segelte|segeltest|segelte|segelten|segeltet|segelten
+sehen|sah|sahst|sah|sahen|saht|sahen
+sein|war|warst|war|waren|wart|waren
+sollen|sollte|solltest|sollte|sollten|solltet|sollten
+spielen|spielte|spieltest|spielte|spielten|spieltet|spielten
+sprechen|sprach|sprachst|sprach|sprachen|spracht|sprachen
+stehen|stand|standst|stand|standen|standet|standen
+stellen|stellte|stelltest|stellte|stellten|stelltet|stellten
+sterben|starb|starbst|starb|starben|starbt|starben
+studieren|studierte|studiertest|studierte|studierten|studiertet|studierten
+suchen|suchte|suchtest|suchte|suchten|suchtet|suchten
+tanzen|tanzte|tanztest|tanzte|tanzten|tanztet|tanzten
+tragen|trug|trugst|trug|trugen|trugt|trugen
+trainieren|trainierte|trainiertest|trainierte|trainierten|trainiertet|trainierten
+treffen|traf|trafst|traf|trafen|traft|trafen
+treiben|trieb|triebst|trieb|trieben|triebt|trieben
+trinken|trank|trankst|trank|tranken|trankt|tranken
+tun|tat|tatst|tat|taten|tatet|taten
+verbessern|verbessernte|verbesserntest|verbessernte|verbessernten|verbesserntet|verbessernten
+verdienen|verdite|verditest|verdite|verditen|verditet|verditen
+vergleichen|verglich|verglichst|verglich|verglichen|verglicht|verglichen
+verkaufen|verkaufte|verkauftest|verkaufte|verkauften|verkauftet|verkauften
+vermessen|vermaß|vermaßest|vermaß|vermaßen|vermaßt|vermaßen
+verstehen|verstand|verstandst|verstand|verstanden|verstandet|verstanden
+versuchen|versuchte|versuchtest|versuchte|versuchten|versuchtet|versuchten
+wandern|wanderte|wandertest|wanderte|wanderten|wandertet|wanderten
+warten|wartte|warttest|wartte|wartten|warttet|wartten
+werden|wurde|wurdest|wurde|wurden|wurdet|wurden
+wissen|wusste|wusstest|wusste|wussten|wusstet|wussten
+wohnen|wohnte|wohntest|wohnte|wohnten|wohntet|wohnten
+wollen|wollte|wolltest|wollte|wollten|wolltet|wollten
+zeigen|zeigte|zeigtest|zeigte|zeigten|zeigtet|zeigten
+zu.nehmen|nahm zu|nahmst zu|nahm zu|nahmen zu|nahmt zu|nahmen zu
+zurück.bringen|brachte zurück|brachtest zurück|brachte zurück|brachten zurück|brachtet zurück|brachten zurück
+zusammen.leben|lebte zusammen|lebtest zusammen|lebte zusammen|lebten zusammen|lebtet zusammen|lebten zusammen

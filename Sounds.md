@@ -129,7 +129,12 @@ sound of pain (ow) or words 'cow' or 'now'.
 
 ### ei
 
+- ein [`eín`] (_one_)
+- der Wein [`weín`] (_wine_)
+
 ### ie
+
+- Wien [`wién`] (_Vienna_)
 
 The combination of German letters i and e generates a sound similar to the English letter “ee” in words "flee" or "free". For example:
 
@@ -268,3 +273,4 @@ The combination of letters `tsch` always produces a sound similar to “ch” in
 - [Learn German for Beginners Complete A1 German Course with Herr Antrim](https://www.youtube.com/watch?v=6Ka_3Rq8JZ4)
 - [German Diphthongs and Consonant Combinations](https://lets-learn-german.com/german-language/beginning-german/diphthongs#ei-german)
 - [German Pronunciation Guide: Vowels, Consonants & Accents](https://www.learngermanonline.org/pronunciation/)
+- [List of words that demonstrate all German consonant and vowel sounds](https://german.stackexchange.com/questions/69709/list-of-words-that-demonstrate-all-german-consonant-and-vowel-sounds)

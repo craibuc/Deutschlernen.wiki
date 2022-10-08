@@ -94,35 +94,35 @@ die Marmelade|jam
 
 Deutsch|English
 ---|---
-das Salz|salt
-def Pfeffer|pepper
-der Senf|mustard
 der Essig|vinegar
-die Soße|sauce
+def Pfeffer|pepper
 das Öl|oil
+das Salz|salt
+der Senf|mustard
+die Soße|sauce
 der Zucker|sugar
 
 ## die Süßigkeiten (sweets)
 
 Deutsch|English
 ---|---
-die Schokolade|chocolate
+das Eis|ice cream
 der Keks|biscuit
 der Kuchen|cake
 der Pfannkuchen|pancake
-das Eis|ice cream
+die Schokolade|chocolate
 
 ## die Getränke (drinks)
 
 Deutsch|English
 ---|---
-der Kaffee|coffee
-der Tee|tea
-die Milch|milk
-der Orangensaft|orange juice
 der Apfelsaft|apple juice
-die Limonade|lemonade
-der Wein|wine
 das Bier|beer
-das Wasser|water
+der Kaffee|coffee
+die Limonade|lemonade
+die Milch|milk
 das Mineralwasser|mineral water
+der Orangensaft|orange juice
+der Tee|tea
+das Wasser|water
+der Wein|wine

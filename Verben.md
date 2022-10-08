@@ -1,146 +1,287 @@
+
+Infinitiv|English|Augenblicke|Notes
+---|---|---|---
+ab.hängen|||
+ab.holen|||
+ab.nehmen|lose weight|M4|
+an.fangen|to begin; to start|M5|
+an.hören|to listen to|M5|
+an.kommen|to arrive|M5|
+an.rufen|to telephone|M5|
+an.sprechen|||
+an.ziehen (sich)|dress|M4|
+arbeiten|to work|M2|
+auf.geben|||
+auf.hören|||
+auf.schreiben|Write down|M4|
+auf.stehen|||
+auf.wachen|||
+aus.geben|||
+aus.gehen|||
+aus.machen|||
+aus.sehen|||
+aus.ziehen (sich)|undress|M4|
+**be**einflussen|to influence|M5|
+**be**nutzen|use; take|M2|
+**be**schreiben|describe|M2|
+**be**sichtigen|sightsee|M5|
+**be**sprechen|discuss|M4|
+**be**stellen|to order; to buy||
+**be**suchen|to visit|M5|
+**be**wegen (sich)|to move|M4|
+bleiben|to stay|M4|
+brauchen|to need|M5|
+buchstabieren|to spell|M1|
+checken|to check||
+danken|to thank|M5|dative verb
+dauern|to last; take|M5|a certain amount of time
+denken|to think|M4|
+diskutieren|to discuss||
+duschen (sich)|to wash (oneself)|M4|
+ein.kaufen|to shop|M5|
+ein.laden|to invite||
+ein.schlafen|to sleep||
+**ent**decken|to discover|M5|
+**ent**spannen (sich)|to relax|M4|
+**ent**werfen|to design|M5|
+**ent**wickeln|to develop|M5|
+**er**fahren|experience|M4|
+**er**finden|to invent|M5|
+**er**holen (sich)|to recover|M4|
+**er**zählen|to tell/share||
+essen|to eat||
+fahren|to drive|M2|
+fallen|to fall||
+fern.sehen|to watch tv||
+finden|to find||
+fliegen|to fly|M5|
+forschen|to research|M5|
+fotografieren|to photograph|M5|
+fragen|to ask||
+geben|to give|M5|dative verb
+gehen|to go|M5|
+gewinnen|to win|M5|
+glauben|believe/think/feel||
+haben|have|M2|
+heiraten|marry||
+heißen|call/name|M1|
+helfen|help/assist||
+herunter.laden|download|M5|
+hoch.laden|upload|M5|
+interessieren|interest|M2|
+joggen|jog||
+kaufen|to buy|M5|
+kennen|to know a person or place|M5|
+kennen.lernen|||
+kommen|to come|M1|
+können|can/may|M2|Modalverb
+laufen|to run|M2|
+leben|to live|M5|
+lernen|learn|M2|
+lesen|to read|M1|
+lieben|love||
+los.fahren|go;leave||
+machen|to do; to make|M1|
+messen|to measure|M5|
+mit.bringen|bring||
+mit.kommen|to come with|M5|
+mit.nehmen|bring/take||
+müssen|must|M2|Modalverb
+nehmen|bring/take||
+öffnen|open||
+passen|fit/suit|M4|
+passieren|to happen; to occur|M5|
+rasieren (sich)|shave||
+reden|talk/speak/discuss||
+regnen|rain||
+reisen|travel|M2|
+reiten|ride a horse||
+sagen|say/tell/know|M1|
+scheinen|shine||
+schminken (sich)||M4|
+schneien|snow||
+schreiben|to write|M1|
+schwimmen|to swim|M4|
+segeln|sail||
+sehen|to see|M2|
+sein|to be|M1|
+sollen|should|M2|Modalverb
+spielen|play|M1|
+sprechen|to speak|M1|
+stehen|stand|M4|
+stellen|provide;make;place||
+sterben|to die|M5|
+studieren|to study|M2|
+suchen|search/seek/find||
+tanzen|dance||
+tragen|wear||
+trainieren|train|M4|
+treffen|meet|M2|
+treiben|drive|M4|
+trinken|drink||
+tun|do;work;take||
+**ver**bessern|to better; to improve|M5|
+**ver**dienen|earn;deserve||
+**ver**gleichen|compare|M4|
+**ver**kaufen|sell||
+**ver**lieben (sich)|fall in love||
+**ver**messen|to measure; survey|M5|
+**ver**stehen|understand|M2|
+**ver**suchen|try|M4|
+wandern|hike||
+warten|wait||
+werden|be;will;become|M2|
+wissen|to know (a fact)|M2|
+wohnen|to live|M1|
+wollen|want|M2|Modalverb
+zeigen|show|M4|
+zu.nehmen|gain weight|M4|
+zurück.bringen|to bring (something) back|M5|
+zusammen.leben|cohabitate||
+
+> NOTE: a dot (.) indicates a separable prefix; bold indicates a inseparable prefix
+
 ## Präsens
 
-Verb|English|Trennbarpräfix|Untrennbarpräfix|Verbformen|1s|2s|3s|1p|2p|3p
----|---|---|---|---|---|---|---|---|---|---
-abhängen||ab||||||||
-abholen||ab||||||||
-abnehmen|lose weight|ab||||||||
-anfangen||an||schwache||fängst|fängt|||
-ankommen||an||schwache||||||
-ansprechen||an||||||||
-anziehen (sich)|dress|an||||||||
-anfangen|to begin; to start|an||schwache||fängst|fängt|||
-anhören|to listen to|an||schwache||||||
-ankommen|to arrive|an||schwache||||||
-anrufen|to telephone|an||schwache||||||
-arbeiten|to work|||schwache||||||
-aufgeben||auf||||||||
-aufhören||auf||||||||
-aufschreiben|to note|auf||||||||
-aufstehen||auf||||||||
-aufwachen||auf||||||||
-ausgeben||aus||||||||
-ausgehen||aus||||||||
-ausmachen||aus||||||||
-aussehen||aus||||||||
-ausziehen (sich)|undress|aus||||||||
-beeinflussen|to influence||be|||||||
-benutzen|use; take||be|||||||
-beschreiben|describe||be|||||||
-besichtigen|sightsee||be|schwache||||||
-besprechen|discuss||be|||||||
-bestellen|to order; to buy||be|||||||
-besuchen|to visit||be|schwache||||||
-bewegen (sich)|To move||be|||||||
-bleiben|to stay|||schwache||||||
-brauchen|to need|||schwache||||||
-buchstabieren|to spell|||||||||
-checken|to check|||||||||
-danken|to thank|||schwache||||||
-dauern|to last; take|||schwache||||||
-denken|to think|||||||||
-diskutieren|to discuss|||||||||
-duschen (sich)|to wash (oneself)|||||||||
-einkaufen|to shop|ein||schwache||||||
-einladen|to invite|ein||||||||
-einschlafen|to sleep|ein||||||||
-entdecken|to discover||ent|schwache||||||
-entspannen (sich)|to relax||ent|||||||
-entwerfen|to design||ent|schwache||||||
-entwickeln|to develop||ent|schwache||||||
-erfahren|experience||er|||||||
-erfinden|to invent||er|schwache||||||
-erholen (sich)|to recover||er|||||||
-erzählen|to tell/share||er|||||||
-essen|to eat|||||||||
-fahren|to drive|||starke||fährst|fährt|||
-fallen|to fall|||||||||
-fernsehen|to watch tv|||||||||
-finden|to find|||||||||
-fliegen|to fly|||schwache||||||
-forschen|to research|||schwache||||||
-fotografieren|to photograph|||schwache||||||
-fragen|to ask|||||||||
-geben|to give|||starke||gibst|gibt|||
-gehen|to go|||schwache||||||
-gewinnen|to win|||schwache||||||
-glauben|believe/think/feel|||||||||
-haben|have|||gemischte||hast|hat|||
-heiraten|marry|||||||||
-heißen|call/name|||gemischte||heißt|heißt|||
-helfen|help/assist|||||||||
-herunterladen|download||herunter|schwache||lädst|lädt|||
-hochladen|upload||hoch|schwache||||||
-interessieren|interest|||||||||
-joggen|jog|||||||||
-kaufen|to buy|||schwache||||||
-kennen|to know a person or place|||schwache||||||
-kennenlernen||kennen||||||||
-kommen|to come|||schwache||||||
-können|can/may|||starke|kann|kannst|kann|||
-laufen|to run|||starke||läufst|läuft|||
-leben|to live|||schwache||||||
-lernen|learn|||||||||
-lesen|to read|||starke||liest|liest|||
-lieben|love|||||||||
-losfahren|go;leave|los||||||||
-machen|to do; to make|||schwache||||||
-messen|to measure|||starke||misst|misst|||
-mitbringen|bring|mit||||||||
-mitkommen|to come with|mit||schwache||||||
-mitnehmen|bring/take|mit||||||||
-müssen|must|||||||||
-nehmen|bring/take|||||||||
-öffnen|open|||||||||
-passen|fit/suit|||||||||
-passieren|to happen; to occur|||schwache||||||
-rasieren (sich)|shave|||||||||
-reden|talk/speak/discuss|||||||||
-regnen|rain|||||||||
-reisen|travel|||schwache||||||
-reiten|ride a horse|||||||||
-sagen|say/tell/know|||||||||
-scheinen|shine|||||||||
-schminken (sich)||||||||||
-schneien|snow|||||||||
-schreiben|to write|||schwache||||||
-schwimmen|to swim|||schwache||||||
-segeln|sail|||||||||
-sehen|to see|||starke||siehst|sieht|||
-sein|to be|||gemischte|bin|bist|ist|sind|seid|sind
-sollen|should|||||||||
-spielen|play|||||||||
-sprechen|to speak|||schwache||sprichst|spricht|||
-stehen|stand|||||||||
-stellen|provide;makep;place|||||||||
-sterben|to die|||starke||stirbst|stirbst|||
-studieren|to study|||schwache||||||
-suchen|search/seek/find|||||||||
-tanzen|dance|||||||||
-tragen|wear|||||||||
-trainieren |Train|||||||||
-treffen|meet|||||||||
-treiben|drive|||||||||
-trinken|drink|||||||||
-tun|do;work;take|||||||||
-verbessern|to better; to improve||ver|schwache||||||
-verdienen|earn;deserve||ver|||||||
-vergleichen |compare||ver|||||||
-verkaufen|sell||ver|||||||
-verlieben (sich)|fall in love||ver|||||||
-vermessen|to measure; survey||ver|schwache||vermisst|vermisst|||
-verstehen|understand||ver|||||||
-versuchen|try||ver|||||||
-wandern|hike|||||||||
-warten|wait|||||||||
-werden|be;will;become|||||||||
-wissen|to know (a fact)|||schwache|weiß|Weißt|weiß|||
-wohnen|to live|||schwache||||||
-wollen|want|||||||||
-zeigen|show|||||||||
-zunehmen|gain weight||zu|||||||
-zurückbringen|to bring (something) back||zu|schwache||||||
-zusammenleben|cohabitate|zusammen||||||||
+Infinitiv|Verbformen|1s|2s|3s|1p|2p|3p
+---|---|---|---|---|---|---|---
+ab.hängen|||||||
+ab.holen|||||||
+ab.nehmen|||||||
+an.fangen|schwache||fängst|fängt|||
+an.hören|schwache||||||
+an.kommen|schwache||||||
+an.rufen|schwache||||||
+an.sprechen|||||||
+an.ziehen (sich)|||||||
+arbeiten|schwache||||||
+auf.geben|||||||
+auf.hören|||||||
+auf.schreiben|||||||
+auf.stehen|||||||
+auf.wachen|||||||
+aus.geben|||||||
+aus.gehen|||||||
+aus.machen|||||||
+aus.sehen|||||||
+aus.ziehen (sich)|||||||
+beeinflußen|schwache||||||
+benutzen|||||||
+beschreiben|||||||
+besichtigen|schwache||||||
+besprechen|||||||
+bestellen|||||||
+besuchen|schwache||||||
+bewegen (sich)|||||||
+bleiben|schwache||||||
+brauchen|schwache||||||
+buchstabieren|||||||
+checken|||||||
+danken|schwache||||||
+dauern|schwache||||||
+denken|||||||
+diskutieren|||||||
+duschen (sich)|||||||
+ein.kaufen|schwache||||||
+ein.laden|||||||
+ein.schlafen|||||||
+entdecken|schwache||||||
+entspannen (sich)|||||||
+entwerfen|schwache||||||
+entwickeln|schwache||||||
+erfahren|||||||
+erfinden|schwache||||||
+erholen (sich)|||||||
+erzählen|||||||
+essen|||||||
+fahren|starke||fährst|fährt|||
+fallen|||||||
+fern.sehen|||||||
+finden|||||||
+fliegen|schwache||||||
+forschen|schwache||||||
+fotografieren|schwache||||||
+fragen|||||||
+geben|starke||gibst|gibt|||
+gehen|schwache||||||
+gewinnen|schwache||||||
+glauben|||||||
+haben|gemischte||hast|hat|||
+heiraten|||||||
+heißen|gemischte||heißt|heißt|||
+helfen|||||||
+herunter.laden|schwache||lädst|lädt|||
+hoch.laden|schwache||||||
+interessieren|||||||
+joggen|||||||
+kaufen|schwache||||||
+kennen|schwache||||||
+kennen.lernen|||||||
+kommen|schwache||||||
+können|starke|kann|kannst|kann|||
+laufen|starke||läufst|läuft|||
+leben|schwache||||||
+lernen|||||||
+lesen|starke||liest|liest|||
+lieben|||||||
+los.fahren|||||||
+machen|schwache||||||
+messen|starke||misst|misst|||
+mit.bringen|||||||
+mit.kommen|schwache||||||
+mit.nehmen|||||||
+müssen|||||||
+nehmen|||||||
+öffnen|||||||
+passen|||||||
+passieren|schwache||||||
+rasieren (sich)|||||||
+reden|||||||
+regnen|||||||
+reisen|schwache||||||
+reiten|||||||
+sagen|||||||
+scheinen|||||||
+schminken (sich)|||||||
+schneien|||||||
+schreiben|schwache||||||
+schwimmen|schwache||||||
+segeln|||||||
+sehen|starke||siehst|sieht|||
+sein|gemischte|bin|bist|ist|sind|seid|sind
+sollen|||||||
+spielen|||||||
+sprechen|schwache||sprichst|spricht|||
+stehen|||||||
+stellen|||||||
+sterben|starke||stirbst|stirbst|||
+studieren|schwache||||||
+suchen|||||||
+tanzen|||||||
+tragen|||||||
+trainieren|||||||
+treffen|||||||
+treiben|||||||
+trinken|||||||
+tun|||||||
+verbessern|schwache||||||
+verdienen|||||||
+vergleichen|||||||
+verkaufen|||||||
+verlieben (sich)|||||||
+vermessen|schwache||vermisst|vermisst|||
+verstehen|||||||
+versuchen|||||||
+wandern|||||||
+warten|||||||
+werden|||||||
+wissen|schwache|weiß|Weißt|weiß|||
+wohnen|schwache||||||
+wollen|||||||
+zeigen|||||||
+zu.nehmen|||||||
+zurück.bringen|schwache||||||
+zusammen.leben|||||||
 
 ## Perfekt
 ### haben
@@ -199,7 +340,7 @@ haben|haben|gehabt|ge + stem + t
 heiraten|haben|geheiratet|ge + stem + t
 heißen|haben|geheißt|ge + stem + t
 helfen|haben|geholfen|ge + infinitive[e -> o]
-herunterladen|haben|heruntergeladen|partizip + ge + infinitive
+herunter.laden|haben|heruntergeladen|partizip + ge + infinitive
 hoch.laden|haben|hochgeladen|partizip + ge + infinitive
 interessieren|haben|interessiert|stem + t
 joggen|haben|gejoggt|ge + stem + t

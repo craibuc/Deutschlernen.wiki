@@ -29,3 +29,4 @@ use of `sollen`,`müssen`||✓|
 ### Reference
 
 - [Wenn vs. als](https://www.gymglish.com/en/wunderbla/german-grammar/wenn-vs-als)
+- [German Lesson (35) - "if" and "when" - als, wenn, ob, wann - A2](https://www.youtube.com/watch?v=T3gxG9oAT04)

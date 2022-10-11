@@ -15,19 +15,19 @@ Das mp3-Format|ist|heute relevant,|`weil`|es||die ganze Musikbranche|verändert|
 
 ## Die Konjunktionen als und wenn
 
-> Semantically, als and wenn connect two thoughts with reference to time and frequency. 
+> Semantically, `als` and `wenn` connect two thoughts with reference to time and frequency. 
 >
-> Als expresses a specific and single moment or period of time in the past:
+> `Als` expresses a specific and single moment or period of time in the past:
 >
-> - Als der Fotograf Daguerre das Foto gemacht hat (Perfekt), ist die Kutsche weggefahren (Präteritum). (single moment)
-> - Als ich jung war (Präteritum), habe ich auch viel in der Natur fotografiert (Perfekt). (period of time)
+> - `Als` der Fotograf Daguerre das Foto **gemacht hat** (Perfekt), ist die Kutsche weggefahren (Perfekt). (single moment)
+> - `Als` ich jung **war** (Präteritum), habe ich auch viel in der Natur fotografiert (Perfekt). (period of time)
 >
-> Wenn expresses a general and recurring action, event, or thought either in the past, present, or (implied) future:
+> `Wenn` expresses a general and recurring action, event, or thought either in the past, present, or (implied) future:
 >
-> - Wenn die Männer vor der Daguerreotypie stehen (Präsens), sollen sie sich nicht bewegen. (present or future)
-> - Ich war (Präteritum) immer sehr glücklich, wenn ich die Natur fotografiert habe (Perfekt). (Past)
+> - `Wenn` die Männer vor der Daguerreotypie **stehen** (Präsens), sollen sie sich nicht bewegen (Präsens). (present or future)
+> - Ich war (Präteritum) immer sehr glücklich, `wenn` ich die Natur **fotografiert habe** (Perfekt). (Past)
 >
-> Grammatically, als and wenn cause the conjugated verb to move to the end of the clause. This is partly why they are called subordinating conjunctions.
+> Grammatically, `als` and `wenn` cause the conjugated verb to move to the end of the clause. This is partly why they are called subordinating conjunctions.
 >
 > -- <cite>Augenblick, 217</cite>
 

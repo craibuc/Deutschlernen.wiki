@@ -1,3 +1,18 @@
+## Die kausale Konjunktion weil
+
+> The subordinating conjunction `weil` has basically the same meaning as `denn`, in that it expresses a causal relationship between two or more statements or phrases. Grammatically, however, `weil` requires that the conjugated verb moves to the end of the clause, creating what is called a **subordinate clause**:
+>
+> Das mp3-Foramt ist heute relevant.  Es hat die ganze Musikbranche verändert.
+
+1|2|3|0|1|2|3|4|5
+---|---|---|---|---|---|---|---|---
+Das mp3-Format|ist|heute relevant,|`denn`|es|hat|die ganze Musikbranche|verändert|
+Das mp3-Format|ist|heute relevant,|`weil`|es||die ganze Musikbranche|verändert|hat
+
+> Note that you must always insert a comma just before `weil`, just as you do before `denn` and many other connectors.
+>
+> -- <cite>Augenblick, 201</cite>
+
 ## Die Konjunktionen als und wenn
 
 > Semantically, als and wenn connect two thoughts with reference to time and frequency. 

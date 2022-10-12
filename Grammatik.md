@@ -1,3 +1,22 @@
+## Über die Vergangenheit kommunizieren: Das Perfekt
+
+> Previously you learned and used the present tense. Now you are learning the **present perfect** tense, which is used to express events that happened in the past. This tense is the one used in conversation, as well as to some extent in written narration, though later in Augenblicke you’ll also learn the simple past or **preterit** tense (Präteritum), which is used primarily to narrate past events in writing.
+
+> This tense is formed with two verbs: a conjugated helping verb (`haben` or `sein`) and a participle. The participle is formed in different ways, depending on the verb category (weak, mixed, strong) and also the verb type (separable or inseparable prefixes).
+
+> This Venn diagram outlines the formation of the participle according to these categories. Note that some types of verbs do not take a `ge-` prefix. These include verbs that end in `-ieren` (interpretieren → interpretiert) and verbs that begin with an inseparable prefix, such as `be-` (besuchen → besucht) or `ver-` (verkaufen → verkauft).
+
+Schwach|Gemischt|Stark
+---|---|---
+`ge + stem + t`|`ge + stem change + t`|`ge + stem change + en`
+machen → gemacht|br**i**ngen → gebr**a**cht|an.rufen → an.gerufen<sup>1</sup>
+besuchen → besucht<sup>2</sup>|w**i**ssen → gew**u**sst|gehen → gegangen
+interpretieren → interpretiert<sup>3</sup>||
+
+> 1. many strong verbs do not change vowel stems in the Perfekt, rather only in the Präteritum, which you’ll learn for haben and sein in this module and fully in a later one.
+> 2. inseparable prefixes don't add `ge`
+> 3. verbs ending in `-ieren` don't add `ge`
+
 ## Die kausale Konjunktion weil
 
 > The subordinating conjunction `weil` has basically the same meaning as `denn`, in that it expresses a causal relationship between two or more statements or phrases. Grammatically, however, `weil` requires that the conjugated verb moves to the end of the clause, creating what is called a **subordinate clause**:

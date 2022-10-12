@@ -19,18 +19,6 @@ interpret**ieren** → interpretiert<sup>3</sup>||
 >
 > -- <cite>Augenblick, 191</cite>
 
-## Das Präteritum von sein und haben
-
-> As mentioned earlier, a second tense you can use to communicate about the past is the **preterit** (das Präteritum), also called the "simple past". It carries the same meaning as the present perfect, so *ich bin gewesen* and *ich war* and *ich habe gehabt* and *ich hatte* mean the same thing respectively. Unlike the Perfekt, though, it stands alone as the conjugated verb in the clause or sentence. As you may have noted in the previous activities, the Präteritum of these verbs is preferred both in conversation and in writing. Here are the conjugations for these two frequently-used verbs:
-
-Verben|1s|2s|3s|1p|2p|3p
----|---|---|---|---|---|---
-haben|hatte|hattest|hatte|hatten|hattet|hatten
-sein|war|warst|war|waren|wart|waren
-
->
-> -- <cite>Augenblick, 205</cite>
-
 ## Die kausale Konjunktion weil
 
 > The subordinating conjunction `weil` has basically the same meaning as `denn`, in that it expresses a causal relationship between two or more statements or phrases. Grammatically, however, `weil` requires that the conjugated verb moves to the end of the clause, creating what is called a **subordinate clause**:
@@ -45,6 +33,18 @@ Das mp3-Format|ist|heute relevant,|`weil`|es||die ganze Musikbranche|verändert|
 > Note that you must always insert a comma just before `weil`, just as you do before `denn` and many other connectors.
 >
 > -- <cite>Augenblick, 201</cite>
+
+## Das Präteritum von sein und haben
+
+> As mentioned earlier, a second tense you can use to communicate about the past is the **preterit** (das Präteritum), also called the "simple past". It carries the same meaning as the present perfect, so *ich bin gewesen* and *ich war* and *ich habe gehabt* and *ich hatte* mean the same thing respectively. Unlike the Perfekt, though, it stands alone as the conjugated verb in the clause or sentence. As you may have noted in the previous activities, the Präteritum of these verbs is preferred both in conversation and in writing. Here are the conjugations for these two frequently-used verbs:
+
+Verben|1s|2s|3s|1p|2p|3p
+---|---|---|---|---|---|---
+haben|hatte|hattest|hatte|hatten|hattet|hatten
+sein|war|warst|war|waren|wart|waren
+
+>
+> -- <cite>Augenblick, 205</cite>
 
 ## Die Konjunktionen als und wenn
 

@@ -1,5 +1,6 @@
 ## Komparativ und Superlativ
 
+> ### Komparativ
 > Comparison in German starts with the adjective that describes the noun. When you compare two objects, concepts, or people you use the adjective and `so ... wie`:
 >
 > - Mein Bruder ist `so` groß `wie` meine Schwester.
@@ -13,6 +14,7 @@ als to the adjective:
 >
 > These two forms are called the *Komparativ*.
 > 
+> ### Superlativ
 > If you want to say that something has the most (or least) of that characteristic, you use the *Superlativ*: This is formed in one of two ways. You can just add `-ste` or `-este`, depending on the ending consonant of the adjective (see footnote below; and compare beliebt in the previous activity) and it takes the same sort of ending as any other adjective:
 >
 > - Schwimmen ist die populär`ste` Sportart.
@@ -31,7 +33,7 @@ Superlativ|`am [Adjektiv]-sten` <sup>1</sup>|Schwimmen ist `am` populär`sten`.
 
 > 1. An e is added when the adjective ends in d, s, sch, t, or z.
 >
-> ### Regelmäßige und unregelmäßige Komparativ und Superlativformen
+> ### Regelmäßige und unregelmäßige
 > Most adjectives used for the comparative and superlative in German are “regular” or *regelmäßig*, meaning the stem vowel does not change. But for some frequently used one-syllable adjectives, those with a root vowel of *a*, *u*, or *o*, the vowel stem does change.
 >
 > In addition, there is a small set of irregular, or *unregelmäßige* comparatives and superlatives.

@@ -1,3 +1,43 @@
+## Komparativ und Superlativ
+
+> Comparison in German starts with the adjective that describes the noun. When you compare two objects, concepts, or people you use the adjective and `so ... wie`:
+>
+> - Mein Bruder ist `so` groß `wie` meine Schwester.
+> - Gymnastik ist `so` populär `wie` Fitnesstraining.
+>
+> If you want to express that something or someone has more (or less) of a particular characteristic, you add `–er` with
+als to the adjective:
+>
+>- Mein Bruder ist größ`er` als meine Schwester.
+>- Fußball ist populär`er` als Handball.
+>
+> These two forms are called the *Komparativ*.
+> 
+> If you want to say that something has the most (or least) of that characteristic, you use the *Superlativ*: This is formed in one of two ways. You can just add `-ste` or `-este`, depending on the ending consonant of the adjective (see footnote below; and compare beliebt in the previous activity) and it takes the same sort of ending as any other adjective:
+>
+> - Schwimmen ist die populär`ste` Sportart.
+> 
+> The other way to express the superlative is with `am` plus the ending `–sten` or `–esten`, again depending on the final
+consonant of the adjective: 
+>
+> - Schwimmen ist `am` populär`sten`.
+>
+Type|Form|Example
+---|---|---
+Komparativ|`so [Adjektiv] wie`|Gymnastik ist `so` populär `wie` Fitnesstraining.
+Komparativ|`[Adjektiv]-er als`|Fußball ist populär`er` als Handball.
+Superlativ|`[Adjektiv]-ste` <sup>1</sup>|Schwimmen ist die populär`ste` Sportart.
+Superlativ|`am [Adjektiv]-sten` <sup>1</sup>|Schwimmen ist `am` populär`sten`.
+
+> 1. An e is added when the adjective ends in d, s, sch, t, or z.
+>
+> ### Regelmäßige und unregelmäßige Komparativ und Superlativformen
+> Most adjectives used for the comparative and superlative in German are “regular” or *regelmäßig*, meaning the stem vowel does not change. But for some frequently used one-syllable adjectives, those with a root vowel of *a*, *u*, or *o*, the vowel stem does change.
+>
+> In addition, there is a small set of irregular, or *unregelmäßige* comparatives and superlatives.
+>
+> -- <cite>Augenblick, 149</cite>
+
 ## Über die Vergangenheit kommunizieren: Das Perfekt
 
 > Previously you learned and used the present tense. Now you are learning the **present perfect** tense, which is used to express events that happened in the past. This tense is the one used in conversation, as well as to some extent in written narration, though later in Augenblicke you’ll also learn the simple past or **preterit** tense (Präteritum), which is used primarily to narrate past events in writing.

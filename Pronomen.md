@@ -44,3 +44,12 @@ Dative|♂/⚲|meinem|deinem|seinem|ihrem|seinem|unserem|eurem|ihrem
 ||∞|meinen|deinen|seinen|ihren|seinen|unseren|euren|ihren
 Genitive|♂/⚲|meines|deines|seines|ihres|seines|unseres|eures|ihres
 ||♀/∞|meiner|deiner|seiner|ihrer|seiner|unserer|eurer|ihrer
+
+## Relativpronomen (relative pronouns)
+
+Case|♂|♀|⚲|∞
+---|---|---|---|---
+Nominativ|der|die|das|die
+Akkusativ|den|die|das|die
+Dative|dem|der|dem|denen
+Genitive|dessen|deren|dessen|deren

@@ -190,3 +190,17 @@ während|**Während des Sommers** reise ich nach Tokyo.
 wegen|**Wegen der Arbeit** muss ich nach Berlin umziehen.
 > 
 > -- <cite>Augenblick, 246</cite>
+
+## Relativpronomen und Relativsätze im Genitiv
+> Earlier in this module you learned about the purpose of relative clauses and how relative pronouns are marked for number, gender, and case. Recall that a relative clause supplies additional information about a previously mentioned person or thing (or things), and the relative pronoun specifically references it (or them):
+>
+>Barbara sieht **die hohen Gebäude**, **deren** Architektur ihr sehr gefällt.
+>
+Case|Maskulin|Feminin|Neutrum|Plural
+---|---|---|---|---
+Nominative|der|die|das|die
+Akkusativ|den|die|das|die
+Dativ|dem|der|dem|denen
+Genitiv|dessen|deren|dessen|deren
+>
+> -- <cite>Augenblick, 250</cite>

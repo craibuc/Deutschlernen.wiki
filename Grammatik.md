@@ -204,3 +204,30 @@ Dativ|dem|der|dem|denen
 Genitiv|dessen|deren|dessen|deren
 >
 > -- <cite>Augenblick, 250</cite>
+
+## Kollokationen mit Präpositionen und Fragestellung mit Kollokationen
+> As you noticed in the preceding activities, some verbs go together with particular prepositions. These are called "collocations" because the two appear and have meaning together. English and many other languages have collocations (e.g., in English, are you interested *in* something, or *for* something?). The best way to learn them is to use them, both in speaking and writing.
+>
+> Because these collocations include prepositions, it means the prepositions must assign case: accusative or dative.
+>
+> ### Asking questions with collocations
+> Further, when you ask a question about an object or an idea through one of these collocations, you use the prefix `wo-` with the preposition. If the preposition starts with a vowel, then you add an `r` for phonological reasons (it flows better).
+>
+> If the object of the preposition is a person (or persons), however, then you use the preposition with the question word *wen* (accusative) or *wem* (dative). In some cases, these also can take the genitive (e.g., "auf wessen E-Mail wartest du?"), but we’ll focus here on the collocations that take accusative and dative, as these are the most frequently used.
+>
+> Note that many of these collocations include reflexive verbs.
+>
+Verb mit fester Präposition|über Objekte und Ideen fragen|über eine Person fragen
+---|---|---
+sich freuen auf + Akk.|Worauf freust du dich?|Auf wen freust du dich?
+sich erinnern an + Akk.|Woran erinnerst du dich?|An wen erinnerst du dich?
+sich gewöhnen an + Akk.|Woran gewöhnst du dich?|An wen gewöhnst du dich?
+sich interessieren für + Akk.|Wofür interessierst du dich?|Für wen interessierst du dich?
+sich informieren über + Akk.|Worüber informierst du dich?|Über wen informierst du dich?
+denken an + Akk.|Woran denkst du?|An wen denkst du?
+suchen nach + Dat.|Wonach suchst du?|Nach wem suchst du?
+sich treffen mit + Dat.|—|Mit wem triffst du dich?
+warten auf + Akk.|Worauf wartest du?|Auf wen wartest du?
+zweifeln an + Dat.|Woran zweifelst du?|An wem zweifelst du?
+>
+> -- <cite>Augenblick, 252</cite>

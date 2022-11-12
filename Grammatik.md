@@ -120,3 +120,31 @@ use of `sollen`,`müssen`||✓|
 
 - [Wenn vs. als](https://www.gymglish.com/en/wunderbla/german-grammar/wenn-vs-als)
 - [German Lesson (35) - "if" and "when" - als, wenn, ob, wann - A2](https://www.youtube.com/watch?v=T3gxG9oAT04)
+
+## Relativsätze und Relativpronomen
+
+### Relative Clauses
+> A relative clause offers additional information about a previously mentioned person (or persons) or object (or objects). The relative pronoun relates directly back to that person or object (or those persons or objects), or the antecedent, called the *Bezugswort* in German.
+>
+> Meine nationale Identität ist **die Sprache**, **die** ich und andere Menschen sprechen.
+>
+>1. Identify the number of the noun for which you wish to provide more information: singular or plural. If it’s plural, then you can skip straight to step three (no gender is assigned in the plural!)
+>
+>1. Identify the gender of the noun (Bezugswort): masculine, feminine, neuter
+>
+>1. 
+>- Identify whether the relative pronoun is the subject, direct object, or indirect object within the relative clause. In the example sentence above, *die* is the direct object. Assign case accordingly: nominative if the relative pronoun is the subject, accusative if it’s the direct object, dative if it’s the indirect object.
+>
+>OR:
+>
+> - If the relative clause includes a preposition, the preposition comes before the relative pronoun and the preposition itself determines its case:
+>
+>*Meine nationale Identität ist **die Gemeinschaft**, in **der** ich aufgewachsen bin.*
+>
+>1. Pay attention to word order. Because relative clauses function as subordinate clauses, the conjugated verb moves to the end of the clause:
+>
+>*Ich habe keine nationale Identität, die mich **definiert**.*
+>
+>1. Make sure you set off the relative clause with a comma!
+>
+> -- <cite>Augenblick, 226</cite>

@@ -231,3 +231,12 @@ warten auf + Akk.|Worauf wartest du?|Auf wen wartest du?
 zweifeln an + Dat.|Woran zweifelst du?|An wem zweifelst du?
 >
 > -- <cite>Augenblick, 252</cite>
+
+## Infinitivsätze mit zu
+> Infinitive clauses with *zu* provide additional information to a main clause without repeating the subject of the sentence. They are formed with *zu* and the infinitive form of the verb. If there is a direct object, then you insert a comma between the main clause and the infinitive clause.
+>
+> - Bürger haben das Recht **zu wählen**.
+> - Wir haben das Recht, **unsere Meinung zu äußern**.
+> - Meine deutschen Freunde haben die Pflicht, **sich auszuweisen**.
+>
+> -- <cite>Augenblick, 274</cite>

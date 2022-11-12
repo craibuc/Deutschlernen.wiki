@@ -148,3 +148,32 @@ use of `sollen`,`müssen`||✓|
 >1. Make sure you set off the relative clause with a comma!
 >
 > -- <cite>Augenblick, 226</cite>
+
+### Relative Pronouns
+
+> Most types of relative clauses use relative pronouns, which look a lot like definite articles. In fact, in all but one instance they are identical to the definite article. Note that the plural dative relative pronoun is *denen* instead of the definite article *den*.
+>
+Case|Maskulin|Feminin|Neutrum|Plural
+---|---|---|---|---
+Nominative|der|die|das|die
+Akkusativ|den|die|das|die
+Dativ|dem|der|dem|denen
+>
+> -- <cite>Augenblick, 227</cite>
+
+## Artikelwörter, Adjektive und Possessivpronomen im Genitiv
+> The genitive case is the fourth and final case in German. When used on its own with a noun, it identifies a relation- ship of possession between two nouns. Most masculine nouns take an `–s` or `–es` to indicate the genitive:
+
+### Bestimmte Artikel und Adjektive im Genitiv
+> Just as adjectives in the other cases also mark the number, gender, and case of the noun, so too do genitive noun constructions. Here are the patterns for der-words and ein-words, with the pattern now complete (nominative, accusative, dative, and genitive!). Note two important things about the genitive adjective endings: (1) they all end in -en, and (2) they are the same for definite and indefinite article words!
+
+Case|Maskulin|Feminin|Neutrum|Plural
+---|---|---|---|---
+Nominative|der deutsch`e` Sprachkurs|die alt`e` Heimat|das neu`e` Land|die ander`en` Länder
+||ein deutsch`er` Sprachkurs|eine alt`e` Heimat|ein neu`es` Land|keine ander`en` Länder
+Akkusativ|den deutsch`en` Sprachkurs|die alt`e` Heimat|das neu`e` Land|die ander`en` Länder
+||einen deutsch`en` Sprachkurs|eine alt`e` Heimat|ein neu`es` Land|keine ander`en` Länder
+Dativ|dem neu`en` Sprachkurs|der alt`en` Heimat|dem neu`en` Land|der ander`en` Länder
+||einem neu`en` Sprachkurs|einer alt`en` Heimat|einem neu`en` Land|keinen ander`en` Länder
+Genitiv|des deutsch`en` Sprachkurs`es`|der alt`en` Heimat|des neu`en` Land`es`|der ander`en` Länder
+||eines deutsch`en` Sprachkurs`es`|einer alt`en` Heimat|eines neu`en` Land`es`|keiner ander`en` Länder

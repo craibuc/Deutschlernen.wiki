@@ -240,3 +240,14 @@ zweifeln an + Dat.|Woran zweifelst du?|An wem zweifelst du?
 > - Meine deutschen Freunde haben die Pflicht, **sich auszuweisen**.
 >
 > -- <cite>Augenblick, 274</cite>
+
+## Infinitivsätze mit um...zu
+> Recall that infinitive clauses provide additional information to a main clause without repeating the subject of the sentence. With the infinitive construction `um...zu` you can provide a reason or reasons for the subject’s actions.
+>
+> It is a sophisticated alternative to using the causal coordinating conjunction *denn* or the causal subordinating conjunction *weil*:
+
+> - **denn**: Ich arbeite freiwillig, <u>denn</u> ich möchte anderen Menschen helfen.
+> - **weil**: Ich arbeite freiwillig, <u>weil</u> ich anderen Menschen helfen möchte.
+> - **um...zu** : Ich arbeite freiwillig, <u>um</u> anderen Menschen <u>zu</u> helfen.
+>
+> -- <cite>Augenblick, 296</cite>
